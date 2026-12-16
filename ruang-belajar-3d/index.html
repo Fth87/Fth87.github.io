@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="Materi dan latihan Pemodelan 3D. Pilih topik, kerjakan soal, lalu pelajari pembahasannya.">
+  <title>Ruang Belajar 3D — Pemodelan 3D</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke isi</a>
+  <header class="site-header">
+    <a class="wordmark" href="#latihan" aria-label="Ruang Belajar 3D, beranda">
+      <span class="wordmark-mark" aria-hidden="true">3D</span>
+      <span><strong>Ruang Belajar</strong><small>Pemodelan 3D</small></span>
+    </a>
+    <nav class="primary-nav" aria-label="Navigasi utama">
+      <button class="nav-tab is-active" id="nav-quiz" type="button" data-view="builder" aria-current="page">Latihan</button>
+      <button class="nav-tab" id="nav-materials" type="button" data-view="materials">Materi</button>
+    </nav>
+    <p class="header-note">Belajar dengan memahami prosesnya.</p>
+  </header>
+
+  <main id="main">
+    <section class="view is-visible" id="builder-view" aria-labelledby="page-title">
+      <div class="page-intro">
+        <div>
+          <p class="eyebrow">PEMODELAN 3D · LATIHAN MANDIRI</p>
+          <h1 id="page-title">Susun latihanmu</h1>
+          <p class="intro-copy">Pilih materi, jenis soal, dan jumlahnya. Setelah selesai, cek jawaban beserta penjelasannya.</p>
+        </div>
+        <div class="bank-summary" aria-live="polite">
+          <strong id="bank-count">Memuat soal…</strong>
+          <span>tersedia di bank soal</span>
+        </div>
+      </div>
+
+      <div class="builder-layout">
+        <form class="builder-form" id="quiz-form">
+          <fieldset class="form-section">
+            <legend><span class="step-no">1</span> Pilih materi</legend>
+            <div class="module-list" id="module-list">
+              <label class="module-option"><input type="checkbox" name="module" value="modeling" checked><span class="module-copy"><strong>Modeling dan Bentuk 3D</strong><small>Mesh, topology, Blender, SketchUp, terrain</small></span><span class="module-count" data-count="modeling">—</span></label>
+              <label class="module-option"><input type="checkbox" name="module" value="visual" checked><span class="module-copy"><strong>Tampilan Visual Scene</strong><small>Material, lighting, kamera, rendering</small></span><span class="module-count" data-count="visual">—</span></label>
+              <label class="module-option"><input type="checkbox" name="module" value="animation" checked><span class="module-copy"><strong>Animasi dan Simulasi</strong><small>Pipeline, rigging, teknik animasi, simulasi</small></span><span class="module-count" data-count="animation">—</span></label>
+              <label class="module-option"><input type="checkbox" name="module" value="game" checked><span class="module-copy"><strong>Workflow Aset Game dan VR</strong><small>Optimasi, UV, baking, ekspor, performa</small></span><span class="module-count" data-count="game">—</span></label>
+            </div>
+            <div class="inline-actions"><button type="button" class="text-button" id="select-all-modules">Pilih semua</button><span aria-hidden="true">·</span><button type="button" class="text-button" id="clear-modules">Kosongkan</button></div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend><span class="step-no">2</span> Sumber soal</legend>
+            <div class="choice-row">
+              <label class="check-option"><input type="checkbox" name="source" value="classroom" checked><span>Soal dari kuis kelas</span></label>
+              <label class="check-option"><input type="checkbox" name="source" value="practice" checked><span>Soal latihan tambahan</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section">
+            <legend><span class="step-no">3</span> Jenis soal</legend>
+            <div class="choice-row type-row">
+              <label class="check-option"><input type="checkbox" name="type" value="single" checked><span>Pilihan tunggal</span></label>
+              <label class="check-option"><input type="checkbox" name="type" value="multiple" checked><span>Pilih beberapa</span></label>
+              <label class="check-option"><input type="checkbox" name="type" value="true_false" checked><span>Benar / salah</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-section count-section">
+            <legend><span class="step-no">4</span> Jumlah soal</legend>
+            <label for="question-count" class="field-label">Berapa soal dalam latihan ini?</label>
+            <div class="count-control"><input id="question-count" name="count" type="number" min="1" max="124" value="20" inputmode="numeric"><span>soal</span></div>
+            <p class="field-help" id="pool-count">Memuat bank soal…</p>
+          </fieldset>
+
+          <details class="question-picker" id="picker-details">
+            <summary>Pilih nomor soal tertentu <span class="optional">opsional</span></summary>
+            <div class="picker-content">
+              <label for="question-search" class="field-label">Cari soal</label>
+              <input class="search-input" id="question-search" type="search" placeholder="Cari kata atau nomor soal…">
+              <div class="picker-toolbar"><span id="picked-count">Belum ada nomor dipilih</span><div><button type="button" class="text-button" id="pick-visible">Pilih yang terlihat</button><button type="button" class="text-button" id="unpick-visible">Batalkan</button></div></div>
+              <div class="picker-list" id="picker-list"></div>
+              <p class="field-help">Jika memilih nomor tertentu, semua soal yang dicentang akan masuk ke latihan.</p>
+            </div>
+          </details>
+
+          <div class="form-footer">
+            <label class="check-option shuffle-option"><input type="checkbox" id="shuffle-questions" checked><span>Acak urutan soal</span></label>
+            <button class="button button-primary" type="submit" id="start-quiz" disabled>Mulai latihan</button>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+        </form>
+
+        <aside class="builder-aside" aria-label="Ringkasan bank soal">
+          <div class="aside-note">
+            <h2>Bank soal</h2>
+            <p>Soal kelas dan latihan tambahan dipisahkan dengan label supaya sumbernya jelas.</p>
+            <dl class="bank-breakdown">
+              <div><dt>Dari kuis kelas</dt><dd id="classroom-count">—</dd></div>
+              <div><dt>Latihan tambahan</dt><dd id="practice-count">—</dd></div>
+            </dl>
+            <a class="aside-link" href="#materi" data-open-materials>Buka materi belajar</a>
+          </div>
+          <p class="source-note">Jawaban dan pembahasan muncul setelah kamu mengirim latihan.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="quiz-view" aria-labelledby="quiz-heading" hidden>
+      <div class="quiz-topline">
+        <div><p class="eyebrow" id="quiz-module-label">LATIHAN</p><h1 id="quiz-heading">Soal</h1></div>
+        <button class="text-button" id="exit-quiz" type="button">Keluar dari latihan</button>
+      </div>
+      <div class="attempt-layout">
+        <aside class="question-nav-panel" aria-label="Navigasi nomor soal">
+          <div class="question-nav-heading"><strong>Nomor soal</strong><span id="attempt-progress">0 / 0 terjawab</span></div>
+          <div class="question-nav" id="question-nav"></div>
+          <div class="nav-legend"><span><i class="legend-dot is-answered"></i>Terjawab</span><span><i class="legend-dot is-flagged"></i>Ditandai</span></div>
+        </aside>
+        <article class="question-panel" id="question-panel" aria-live="polite">
+          <div class="question-meta"><span id="question-number">Soal 1</span><span id="question-origin" class="origin-label"></span><button class="flag-button" id="flag-question" type="button" aria-pressed="false">Tandai untuk dicek</button></div>
+          <h2 id="question-prompt">Memuat soal…</h2>
+          <p class="selection-hint" id="selection-hint"></p>
+          <form id="answer-form"><fieldset class="answer-list" id="answer-list"><legend class="sr-only">Pilih jawaban</legend></fieldset></form>
+          <div class="question-controls"><button class="button button-quiet" id="previous-question" type="button">Sebelumnya</button><span id="question-position">1 / 1</span><button class="button button-primary" id="next-question" type="button">Berikutnya</button></div>
+          <div class="finish-prompt" id="finish-prompt" hidden>
+            <p id="finish-message"></p><div><button class="button button-quiet" id="keep-working" type="button">Lanjutkan</button><button class="button button-primary" id="confirm-finish" type="button">Kirim jawaban</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="results-view" aria-labelledby="results-heading" hidden>
+      <div class="results-intro">
+        <p class="eyebrow">HASIL LATIHAN</p>
+        <h1 id="results-heading">Jawabanmu</h1>
+        <div class="score-line"><strong id="score-value">0 / 0</strong><span id="score-detail"></span></div>
+        <p class="result-summary" id="result-summary"></p>
+        <div class="result-actions"><button class="button button-primary" id="new-quiz" type="button">Buat latihan baru</button><button class="button button-quiet" id="review-wrong" type="button">Tinjau jawaban salah</button></div>
+      </div>
+      <div class="review-toolbar"><h2>Pembahasan soal</h2><div class="filter-tabs" role="group" aria-label="Filter hasil"><button type="button" class="filter-tab is-active" data-review-filter="all">Semua</button><button type="button" class="filter-tab" data-review-filter="wrong">Perlu dipelajari</button><button type="button" class="filter-tab" data-review-filter="correct">Sudah benar</button></div></div>
+      <div class="review-list" id="review-list"></div>
+    </section>
+
+    <section class="view materials-view" id="materials-view" aria-labelledby="materials-heading" hidden>
+      <div class="page-intro material-intro"><div><p class="eyebrow">MATERI KULIAH</p><h1 id="materials-heading">Baca dan ulangi</h1><p class="intro-copy">Empat panduan ringkas. Istilah teknis tetap dalam bahasa aslinya.</p></div></div>
+      <div class="materials-layout">
+        <aside class="material-list-panel"><h2>Pilih materi</h2><div class="material-list" id="material-list"></div></aside>
+        <section class="material-reader" aria-label="Pembaca materi">
+          <div class="reader-heading"><div><p class="eyebrow" id="material-kicker">MATERI 01</p><h2 id="material-title">Modeling dan Bentuk 3D</h2></div><a id="material-download" class="text-button" href="./materi/panduan/01-modeling-dan-bentuk-3d.pdf" download>Unduh PDF</a></div>
+          <p id="material-description" class="reader-description"></p>
+          <iframe id="material-frame" title="Pratinjau materi Pemodelan 3D" src="./materi/panduan/01-modeling-dan-bentuk-3d.pdf"></iframe>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>Ruang Belajar 3D</span><span>Materi untuk latihan mandiri</span></footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>

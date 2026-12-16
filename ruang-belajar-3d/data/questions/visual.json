@@ -1,0 +1,1319 @@
+{
+  "module": "visual",
+  "questions": [
+    {
+      "id": "class-q01",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 1,
+      "type": "single",
+      "prompt": "Salah satu metode yang dapat digunakan untuk membuat efek ombak adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fractals"
+        },
+        {
+          "id": "B",
+          "text": "HDRI map"
+        },
+        {
+          "id": "C",
+          "text": "Heightfield"
+        },
+        {
+          "id": "D",
+          "text": "Dynamic alpha plane"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Heightfield membentuk tinggi permukaan dari data ketinggian. Dynamic alpha plane adalah pendekatan visual sederhana untuk membuat permukaan air tampak bergerak, tetapi jawaban yang ditandai pada PDF untuk soal ini adalah Heightfield."
+    },
+    {
+      "id": "class-q03",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 3,
+      "type": "single",
+      "prompt": "Metode yang paling baik untuk menghitung caustics adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gouraud shading"
+        },
+        {
+          "id": "B",
+          "text": "Alpha map"
+        },
+        {
+          "id": "C",
+          "text": "Photon mapping"
+        },
+        {
+          "id": "D",
+          "text": "Bump mapping"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Caustics adalah pola cahaya terkonsentrasi akibat pantulan atau pembiasan. Photon mapping menyimpan informasi photon dari sumber cahaya dan dapat memperkirakan pola tersebut."
+    },
+    {
+      "id": "class-q04",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 4,
+      "type": "single",
+      "prompt": "Normal map memakai citra RGB karena tiga kanalnya digunakan untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyimpan tiga tingkat LOD"
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan tiga tingkat transparansi"
+        },
+        {
+          "id": "C",
+          "text": "Menyimpan koordinat X, Y, Z yang memengaruhi sudut normal"
+        },
+        {
+          "id": "D",
+          "text": "Mengatur tiga sumber cahaya"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Tiga kanal RGB menyandikan arah normal pada sumbu X, Y, dan Z. Renderer memakai arah ini untuk menghitung shading detail tanpa menambah geometri."
+    },
+    {
+      "id": "class-q10",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 10,
+      "type": "single",
+      "prompt": "Metode yang dapat digunakan untuk membuat efek visual langit dengan pencahayaan berbasis gambar atau image-based lighting adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sky Map"
+        },
+        {
+          "id": "B",
+          "text": "Normal Map"
+        },
+        {
+          "id": "C",
+          "text": "UV Map"
+        },
+        {
+          "id": "D",
+          "text": "HDRI Map"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "HDRI map berisi informasi lingkungan dan rentang cahaya yang luas. Gambar ini dapat dipakai sebagai lingkungan pencahayaan dan pantulan."
+    },
+    {
+      "id": "class-q13",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 13,
+      "type": "single",
+      "prompt": "Berikut adalah properti dasar sebuah cahaya ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Color, jenis sumber cahaya, dan decay"
+        },
+        {
+          "id": "B",
+          "text": "Color, shadows, dan decay"
+        },
+        {
+          "id": "C",
+          "text": "Tidak ada jawaban yang benar"
+        },
+        {
+          "id": "D",
+          "text": "Color, intensity, dan decay"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Properti dasar cahaya yang dibahas adalah Color, Intensity, dan Decay: warna, kekuatan, dan penurunan intensitas terhadap jarak."
+    },
+    {
+      "id": "class-q14",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 14,
+      "type": "true_false",
+      "prompt": "Gradasi warna dapat terbentuk dari hasil perkalian antara vektor normal dengan vektor arah datangnya cahaya.",
+      "options": [
+        {
+          "id": "T",
+          "text": "Benar"
+        },
+        {
+          "id": "F",
+          "text": "Salah"
+        }
+      ],
+      "answer": [
+        "T"
+      ],
+      "explanation": "Dalam diffuse shading, sudut antara normal permukaan dan arah cahaya memengaruhi intensitas. Permukaan yang menghadap cahaya biasanya tampak lebih terang."
+    },
+    {
+      "id": "class-q16",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 16,
+      "type": "single",
+      "prompt": "Efek kamera yang membuat hanya objek pada jarak fokus tertentu yang tampak tajam disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Depth of field"
+        },
+        {
+          "id": "B",
+          "text": "Barrel distortion"
+        },
+        {
+          "id": "C",
+          "text": "Lens flare"
+        },
+        {
+          "id": "D",
+          "text": "Motion blur"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Depth of field mengatur rentang jarak yang tampak fokus. Objek di depan atau belakang rentang itu dapat tampak blur."
+    },
+    {
+      "id": "class-q19",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 19,
+      "type": "single",
+      "prompt": "Rendering adalah proses ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyusun tulang (armature) pada karakter"
+        },
+        {
+          "id": "B",
+          "text": "Mengompresi file ke format tertentu"
+        },
+        {
+          "id": "C",
+          "text": "Menghasilkan citra 2D dari scene 3D dengan mempertimbangkan kamera, geometri, material, pencahayaan, dan parameter render"
+        },
+        {
+          "id": "D",
+          "text": "Menggambar sketsa karakter"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Renderer menghitung bagaimana scene 3D terlihat dari kamera, lalu menghasilkan pixel 2D dengan memperhitungkan geometri, material, cahaya, dan pengaturan render."
+    },
+    {
+      "id": "class-q20",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 20,
+      "type": "single",
+      "prompt": "Tiga properti dasar sebuah lampu adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Color, intensity, dan decay"
+        },
+        {
+          "id": "B",
+          "text": "Focal length, aperture, dan shift"
+        },
+        {
+          "id": "C",
+          "text": "Key, fill, dan rim"
+        },
+        {
+          "id": "D",
+          "text": "Position, scale, dan rotation"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Color, intensity, dan decay adalah properti dasar sumber cahaya. Focal length dan aperture adalah istilah kamera; key/fill/rim adalah peran lampu dalam setup pencahayaan."
+    },
+    {
+      "id": "class-q21",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 21,
+      "type": "single",
+      "prompt": "Photon mapping memperbaiki ray tracing dengan menambahkan efek ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha mapping dan bump mapping"
+        },
+        {
+          "id": "B",
+          "text": "Barrel distortion dan lens flare"
+        },
+        {
+          "id": "C",
+          "text": "Scanline dan Z-depth"
+        },
+        {
+          "id": "D",
+          "text": "Caustics dan subsurface scattering"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Photon mapping membantu menghitung efek cahaya yang sulit, termasuk caustics dan subsurface scattering."
+    },
+    {
+      "id": "class-q23",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 23,
+      "type": "single",
+      "prompt": "Metode penambahan material pada objek yang menyebabkan perubahan geometri penyusun objek adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Texture maps"
+        },
+        {
+          "id": "B",
+          "text": "Displacement maps"
+        },
+        {
+          "id": "C",
+          "text": "UV maps"
+        },
+        {
+          "id": "D",
+          "text": "Normal maps"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Displacement menggeser permukaan sepanjang normal sehingga geometri dan, bila cukup detail, siluet dapat berubah. UV dan normal map tidak mengubah bentuk mesh."
+    },
+    {
+      "id": "class-q27",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 27,
+      "type": "single",
+      "prompt": "Pernyataan yang benar tentang bump map adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peta yang membuat sebagian model transparan"
+        },
+        {
+          "id": "B",
+          "text": "Peta grayscale yang memberi simulasi ketinggian tanpa mengubah geometri, sehingga siluet tetap sama"
+        },
+        {
+          "id": "C",
+          "text": "Peta RGB yang mengubah arah normal"
+        },
+        {
+          "id": "D",
+          "text": "Peta grayscale yang benar-benar menggeser geometri"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Bump map mengubah kesan permukaan melalui shading, bukan dengan menggeser vertex. Karena geometri tetap, siluet model tidak mendapat detail baru."
+    },
+    {
+      "id": "class-q28",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 28,
+      "type": "single",
+      "prompt": "Kamera orthographic cocok untuk game bergaya isometric karena ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mendukung pembiasan cahaya"
+        },
+        {
+          "id": "B",
+          "text": "Menghasilkan tampilan fisheye 360°"
+        },
+        {
+          "id": "C",
+          "text": "Objek jauh tampak lebih kecil sehingga terasa lebih dalam"
+        },
+        {
+          "id": "D",
+          "text": "Ukuran objek tidak mengecil hanya karena semakin jauh dari kamera"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Pada orthographic projection, jarak tidak membuat objek tampak lebih kecil. Ini membantu menjaga ukuran relatif dan tampilan isometric yang konsisten."
+    },
+    {
+      "id": "class-q30",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 30,
+      "type": "single",
+      "prompt": "Teknik yang dapat dipakai pada visualisasi ruang dalam, saat cahaya masuk lewat jendela lalu dipantulkan ke benda sekitar, adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dynamic alpha plane dan fractals"
+        },
+        {
+          "id": "B",
+          "text": "Alpha map dan HDRI"
+        },
+        {
+          "id": "C",
+          "text": "Heightfield dan particles"
+        },
+        {
+          "id": "D",
+          "text": "Ambient occlusion dan global illumination"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Global illumination memperhitungkan cahaya tidak langsung yang memantul di ruangan. Ambient occlusion menambah kesan kontak dan gelap pada celah."
+    },
+    {
+      "id": "class-q33",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 33,
+      "type": "single",
+      "prompt": "Pernyataan yang benar mengenai alpha transparency adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha map dapat membuat bagian tekstur tidak terlihat atau tembus; efeknya berbeda dari pembiasan cahaya"
+        },
+        {
+          "id": "B",
+          "text": "Menghasilkan caustics pada permukaan melengkung"
+        },
+        {
+          "id": "C",
+          "text": "Membelokkan cahaya sesuai indeks bias"
+        },
+        {
+          "id": "D",
+          "text": "Sama persis dengan transparansi hasil ray tracing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Alpha map mengatur opacity bagian tekstur. Refraction atau ray-traced transparency menghitung cahaya yang menembus dan dapat membelok; keduanya bukan efek yang sama."
+    },
+    {
+      "id": "class-q35",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 35,
+      "type": "single",
+      "prompt": "Perbedaan utama displacement map dengan normal map adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keduanya identik"
+        },
+        {
+          "id": "B",
+          "text": "Displacement map hanya dipakai pada video game"
+        },
+        {
+          "id": "C",
+          "text": "Normal map mengubah geometri, displacement map tidak"
+        },
+        {
+          "id": "D",
+          "text": "Displacement map mengubah tinggi permukaan sepanjang normal sehingga siluet juga dapat memperoleh detail"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Normal map mengubah arah shading tanpa mengubah mesh. Displacement benar-benar memindahkan permukaan sepanjang normal, sehingga siluet dapat berubah."
+    },
+    {
+      "id": "class-q37",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 37,
+      "type": "single",
+      "prompt": "Shader yang berguna untuk permukaan kasar seperti plester, kulit, dan pasir adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lambert"
+        },
+        {
+          "id": "B",
+          "text": "Cook-Torrance"
+        },
+        {
+          "id": "C",
+          "text": "Phong"
+        },
+        {
+          "id": "D",
+          "text": "Oren-Nayar"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Oren–Nayar dirancang untuk respons diffuse pada permukaan kasar seperti plester, kulit, dan pasir."
+    },
+    {
+      "id": "class-q40",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 40,
+      "type": "single",
+      "prompt": "Renderer lights (lampu bawaan aplikasi render) umumnya ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dapat memberi hasil lebih baik dan kontrol lebih banyak"
+        },
+        {
+          "id": "B",
+          "text": "Tidak dapat diakses oleh pengguna"
+        },
+        {
+          "id": "C",
+          "text": "Hanya dapat dipakai untuk film"
+        },
+        {
+          "id": "D",
+          "text": "Menggantikan seluruh kebutuhan material"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Lampu khusus renderer dapat menyediakan kontrol dan hasil yang lebih sesuai dengan engine tersebut. Lampu tetap tidak menggantikan material."
+    },
+    {
+      "id": "class-q42",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 42,
+      "type": "true_false",
+      "prompt": "Reflection maps dapat digunakan untuk menambahkan efek pencerminan pada sebuah objek.",
+      "options": [
+        {
+          "id": "T",
+          "text": "Benar"
+        },
+        {
+          "id": "F",
+          "text": "Salah"
+        }
+      ],
+      "answer": [
+        "T"
+      ],
+      "explanation": "Reflection map adalah gambar dari lingkungan atau objek yang ingin terlihat sebagai pantulan pada permukaan."
+    },
+    {
+      "id": "class-q43",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 43,
+      "type": "true_false",
+      "prompt": "Kamera di Blender hanya memiliki perspective dan orthographic; panoramic atau custom projection tidak tersedia.",
+      "options": [
+        {
+          "id": "T",
+          "text": "Benar"
+        },
+        {
+          "id": "F",
+          "text": "Salah"
+        }
+      ],
+      "answer": [
+        "F"
+      ],
+      "explanation": "Pernyataan itu salah. Materi kuliah juga membahas kamera panoramic dan pengaturan custom, selain perspective dan orthographic."
+    },
+    {
+      "id": "class-q48",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 48,
+      "type": "single",
+      "prompt": "Mode kamera yang berguna untuk panorama 360° dan environment map adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Panoramic"
+        },
+        {
+          "id": "B",
+          "text": "Perspective"
+        },
+        {
+          "id": "C",
+          "text": "Custom"
+        },
+        {
+          "id": "D",
+          "text": "Orthographic"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Panoramic projection mencakup bidang pandang sangat luas. Mode equirectangular dapat menyimpan panorama 360°."
+    },
+    {
+      "id": "class-q51",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 51,
+      "type": "single",
+      "prompt": "Dibanding Phong, shader Blinn (Blinn-Phong) dapat lebih efisien jika ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Scene memakai banyak point light"
+        },
+        {
+          "id": "B",
+          "text": "Lampu datang dari arah umum/infinite, misalnya sinar matahari"
+        },
+        {
+          "id": "C",
+          "text": "Objek transparan"
+        },
+        {
+          "id": "D",
+          "text": "Objek sangat kasar"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Blinn–Phong dapat lebih efisien saat arah cahaya dianggap umum dan tetap, seperti simulated sunlight. Performa sebenarnya bergantung implementasi dan kondisi scene."
+    },
+    {
+      "id": "class-q52",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 52,
+      "type": "single",
+      "prompt": "Gobo adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bukan termasuk teknik cahaya"
+        },
+        {
+          "id": "B",
+          "text": "Sumber cahaya yang selalu tidak berarah"
+        },
+        {
+          "id": "C",
+          "text": "Pola/gambar yang membentuk cahaya yang diproyeksikan"
+        },
+        {
+          "id": "D",
+          "text": "Sumber cahaya untuk mengubah material"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Gobo adalah pola atau gambar yang ditempatkan pada jalur cahaya untuk membentuk pola sorotan."
+    },
+    {
+      "id": "class-q53",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 53,
+      "type": "single",
+      "prompt": "Pada bump map grayscale, warna hitam dan putih masing-masing mewakili ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ketinggian tertinggi dan terendah"
+        },
+        {
+          "id": "B",
+          "text": "Ketinggian terendah dan tertinggi"
+        },
+        {
+          "id": "C",
+          "text": "Arah normal X dan Y"
+        },
+        {
+          "id": "D",
+          "text": "Transparan penuh dan opak penuh"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Dalam konvensi yang dipakai materi, hitam menandakan nilai ketinggian rendah dan putih nilai tinggi."
+    },
+    {
+      "id": "class-q54",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 54,
+      "type": "single",
+      "prompt": "Bitmap grayscale yang dipakai untuk mengubah transparansi tekstur, misalnya label, karat, atau cat terkelupas, adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha map"
+        },
+        {
+          "id": "B",
+          "text": "Normal map"
+        },
+        {
+          "id": "C",
+          "text": "Displacement map"
+        },
+        {
+          "id": "D",
+          "text": "Bump map"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Alpha map menggunakan nilai grayscale sebagai mask opacity. Ia dapat membuat bagian gambar tampak, semi-transparan, atau hilang."
+    },
+    {
+      "id": "class-q56",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 56,
+      "type": "single",
+      "prompt": "Shader yang mengubah warna tiap face berdasarkan sudut hadapnya dan jaraknya dari lampu virtual adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gouraud"
+        },
+        {
+          "id": "B",
+          "text": "Lambert"
+        },
+        {
+          "id": "C",
+          "text": "Blinn"
+        },
+        {
+          "id": "D",
+          "text": "Phong"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Lambert adalah diffuse shading sederhana. Intensitas permukaan dipengaruhi arah normal terhadap cahaya dan kuat cahaya yang diterima."
+    },
+    {
+      "id": "class-q57",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 57,
+      "type": "single",
+      "prompt": "Highlight yang memanjang mengikuti struktur kekasaran paralel, seperti pada CD, rambut, atau logam sikat, merupakan ciri ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subsurface scattering"
+        },
+        {
+          "id": "B",
+          "text": "Caustics"
+        },
+        {
+          "id": "C",
+          "text": "Anisotropic reflection"
+        },
+        {
+          "id": "D",
+          "text": "Ambient occlusion"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Permukaan anisotropic memiliki respons pantulan yang bergantung arah. Karena itu highlight dapat memanjang mengikuti serat atau garis permukaan."
+    },
+    {
+      "id": "class-q60",
+      "module": "visual",
+      "source": "classroom",
+      "sourceNumber": 60,
+      "type": "single",
+      "prompt": "Reflection map adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peta untuk membuat sebagian model transparan"
+        },
+        {
+          "id": "B",
+          "text": "Peta grayscale yang mengubah geometri permukaan"
+        },
+        {
+          "id": "C",
+          "text": "Peta RGB yang menyimpan arah normal"
+        },
+        {
+          "id": "D",
+          "text": "Gambar dari lingkungan/objek yang ingin dipantulkan pada permukaan"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Reflection map menyediakan gambar yang akan terlihat pada pantulan. Ia berbeda dari alpha, displacement, dan normal map."
+    },
+    {
+      "id": "practice-visual-01",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Tekstur dinding membutuhkan tonjolan kecil, tetapi kontur siluet tetap halus. Map yang paling ringan untuk ilusi ini adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bump map"
+        },
+        {
+          "id": "B",
+          "text": "Displacement map"
+        },
+        {
+          "id": "C",
+          "text": "Alpha map"
+        },
+        {
+          "id": "D",
+          "text": "Reflection map"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Bump map memengaruhi shading tanpa menggeser mesh. Karena itu siluet tidak berubah."
+    },
+    {
+      "id": "practice-visual-02",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Normal map berwarna ungu kebiruan karena ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengkodekan arah normal ke kanal warna RGB"
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan frame animasi"
+        },
+        {
+          "id": "C",
+          "text": "Membuat objek transparan"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah posisi kamera"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Kanal RGB menyimpan komponen arah normal. Warna yang terlihat adalah encoding data, bukan warna material yang akan ditampilkan."
+    },
+    {
+      "id": "practice-visual-03",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Jika batu harus memiliki retakan yang tampak pada tepi siluet, map yang paling sesuai adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "UV map"
+        },
+        {
+          "id": "B",
+          "text": "Alpha map"
+        },
+        {
+          "id": "C",
+          "text": "Displacement map"
+        },
+        {
+          "id": "D",
+          "text": "Reflection map"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Displacement mengubah tinggi/geometri permukaan. Detail dapat muncul pada siluet jika mesh memiliki subdivisi yang cukup."
+    },
+    {
+      "id": "practice-visual-04",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Untuk membuat daun dengan bagian transparan memakai tekstur pada bidang sederhana, gunakan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Alpha map"
+        },
+        {
+          "id": "B",
+          "text": "Photon map"
+        },
+        {
+          "id": "C",
+          "text": "Normal map"
+        },
+        {
+          "id": "D",
+          "text": "Reflection map"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Alpha map mengatur bagian gambar yang terlihat atau transparan. Ini menghindari pembuatan setiap lekukan daun sebagai mesh."
+    },
+    {
+      "id": "practice-visual-05",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa yang terjadi pada cahaya saat refraction?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cahaya berubah arah saat melewati material/medium"
+        },
+        {
+          "id": "B",
+          "text": "Tekstur berubah menjadi UV"
+        },
+        {
+          "id": "C",
+          "text": "Mesh otomatis di-retopology"
+        },
+        {
+          "id": "D",
+          "text": "Semua cahaya dihapus"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Refraction adalah pembelokan cahaya saat melewati perbedaan medium atau material."
+    },
+    {
+      "id": "practice-visual-06",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Lampu yang menghasilkan sorotan berbentuk kerucut disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Point"
+        },
+        {
+          "id": "B",
+          "text": "Spot"
+        },
+        {
+          "id": "C",
+          "text": "Area"
+        },
+        {
+          "id": "D",
+          "text": "Directional"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Spotlight membatasi cahaya pada kerucut/sudut tertentu."
+    },
+    {
+      "id": "practice-visual-07",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Dalam model pencahayaan, matahari sering didekati dengan directional light karena ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sumber dianggap sangat jauh sehingga arah lebih penting dari posisi dan decay"
+        },
+        {
+          "id": "B",
+          "text": "Matahari tidak memiliki warna"
+        },
+        {
+          "id": "C",
+          "text": "Directional light hanya bekerja di dalam ruangan"
+        },
+        {
+          "id": "D",
+          "text": "Cahaya tidak menghasilkan bayangan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Karena jaraknya sangat jauh, sinar matahari dapat dianggap datang dari arah yang sama dan tidak melemah signifikan dalam scene kecil."
+    },
+    {
+      "id": "practice-visual-08",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Lampu terasa terlalu redup pada seluruh objek. Properti yang pertama diperiksa adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Intensity"
+        },
+        {
+          "id": "B",
+          "text": "UV seam"
+        },
+        {
+          "id": "C",
+          "text": "Polygon budget"
+        },
+        {
+          "id": "D",
+          "text": "Orthographic scale"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Intensity mengatur kekuatan cahaya. Decay mengatur penurunan terhadap jarak; Color mengatur warna."
+    },
+    {
+      "id": "practice-visual-09",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Ambient occlusion terutama membantu menegaskan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kontak dan celah di antara permukaan"
+        },
+        {
+          "id": "B",
+          "text": "Pembiasan pada kaca"
+        },
+        {
+          "id": "C",
+          "text": "UV layout"
+        },
+        {
+          "id": "D",
+          "text": "Gerak tulang"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "AO memperkuat kesan gelap di area yang berdekatan/tertutup, misalnya sudut atau kontak objek."
+    },
+    {
+      "id": "practice-visual-10",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa fungsi utama HDRI dalam image-based lighting?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memberi lingkungan gambar untuk pencahayaan dan pantulan"
+        },
+        {
+          "id": "B",
+          "text": "Membuat topology quad"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur rig karakter"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah frame rate"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "HDRI menyediakan distribusi cahaya lingkungan yang dapat menerangi scene dan terlihat pada pantulan."
+    },
+    {
+      "id": "practice-visual-11",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Gambar bermotif kisi yang ditempatkan agar bayangan lampu membentuk pola disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gobo"
+        },
+        {
+          "id": "B",
+          "text": "UV island"
+        },
+        {
+          "id": "C",
+          "text": "LOD"
+        },
+        {
+          "id": "D",
+          "text": "Armature"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Gobo menyaring atau membentuk cahaya dengan pola/gambar."
+    },
+    {
+      "id": "practice-visual-12",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Untuk membuat objek di kejauhan tidak tampak mengecil dalam game isometric, pilih ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perspective"
+        },
+        {
+          "id": "B",
+          "text": "Orthographic"
+        },
+        {
+          "id": "C",
+          "text": "Fisheye"
+        },
+        {
+          "id": "D",
+          "text": "Depth of field"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Orthographic projection tidak menskalakan objek berdasarkan jarak kamera."
+    },
+    {
+      "id": "practice-visual-13",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Perubahan focal length pada kamera perspective terutama memengaruhi ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Field of view dan kesan perspektif"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah vertex pada mesh"
+        },
+        {
+          "id": "C",
+          "text": "Nama material"
+        },
+        {
+          "id": "D",
+          "text": "Weight painting"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Focal length memengaruhi seberapa luas bidang pandang dan kesan kompresi perspektif."
+    },
+    {
+      "id": "practice-visual-14",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "multiple",
+      "difficulty": "medium",
+      "prompt": "Pilih semua pernyataan yang benar tentang EEVEE dan Cycles.",
+      "options": [
+        {
+          "id": "A",
+          "text": "EEVEE umumnya cepat untuk preview/interaksi"
+        },
+        {
+          "id": "B",
+          "text": "Cycles menggunakan path tracing"
+        },
+        {
+          "id": "C",
+          "text": "Cycles selalu lebih cepat pada semua scene"
+        },
+        {
+          "id": "D",
+          "text": "Pilihan engine memengaruhi kualitas dan waktu render"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "EEVEE biasanya mengutamakan kecepatan/rasterization, sedangkan Cycles memakai path tracing. Perbandingan waktu bergantung scene dan hardware."
+    },
+    {
+      "id": "practice-visual-15",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Jika sampel render ditambah, hasil umumnya ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lebih bersih dari noise tetapi lebih lama dihitung"
+        },
+        {
+          "id": "B",
+          "text": "Pasti kehilangan bayangan"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi resolusi otomatis"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah kamera menjadi orthographic"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Lebih banyak sampel biasanya memperbaiki estimasi cahaya dan mengurangi noise, dengan biaya waktu render."
+    },
+    {
+      "id": "practice-visual-16",
+      "module": "visual",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Dalam material PBR, Roughness terutama mengontrol ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Seberapa lebar/kabur pantulan specular"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah bone"
+        },
+        {
+          "id": "C",
+          "text": "Letak UV seam"
+        },
+        {
+          "id": "D",
+          "text": "Jarak clipping kamera"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Roughness menggambarkan seberapa kasar mikropermukaan; roughness tinggi membuat pantulan lebih menyebar."
+    }
+  ]
+}

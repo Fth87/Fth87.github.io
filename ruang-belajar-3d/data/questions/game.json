@@ -1,0 +1,861 @@
+{
+  "module": "game",
+  "questions": [
+    {
+      "id": "class-q18",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 18,
+      "type": "single",
+      "prompt": "Dalam alur modeling aset game, setelah mengumpulkan referensi dan menentukan polygon budget, langkah berikutnya adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menerapkan scale"
+        },
+        {
+          "id": "B",
+          "text": "Blockout bentuk dasar dengan primitive"
+        },
+        {
+          "id": "C",
+          "text": "Melakukan weight painting"
+        },
+        {
+          "id": "D",
+          "text": "Mengekspor model"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Blockout menguji siluet, proporsi, dan volume utama sebelum detail dibuat. Ini mengurangi waktu yang terbuang pada bentuk yang belum benar."
+    },
+    {
+      "id": "class-q24",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 24,
+      "type": "single",
+      "prompt": "Pada workflow Level of Detail, LOD0 dipakai untuk objek ... dan level berikutnya umumnya mengurangi polygon sekitar ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dekat kamera; sekitar 50%"
+        },
+        {
+          "id": "B",
+          "text": "Dekat kamera; sekitar 5%"
+        },
+        {
+          "id": "C",
+          "text": "Jauh dari kamera; sekitar 50%"
+        },
+        {
+          "id": "D",
+          "text": "Jauh dari kamera; sekitar 5%"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "LOD0 adalah versi detail untuk objek dekat kamera. Level yang lebih jauh memakai mesh lebih sederhana; angka 50% di materi adalah panduan, bukan aturan universal."
+    },
+    {
+      "id": "class-q25",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 25,
+      "type": "single",
+      "prompt": "Workflow non-destructive dalam modeling berarti ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menggunakan modifier tanpa Apply agar dapat diubah kembali"
+        },
+        {
+          "id": "B",
+          "text": "Modeling tanpa Edit Mode"
+        },
+        {
+          "id": "C",
+          "text": "Modeling tanpa texture"
+        },
+        {
+          "id": "D",
+          "text": "Modeling dengan n-gon"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Modifier yang belum di-Apply menyimpan parameter agar perubahan masih dapat diedit. Ini memudahkan revisi."
+    },
+    {
+      "id": "class-q26",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 26,
+      "type": "single",
+      "prompt": "Format ekspor yang umumnya dipakai untuk mesh statis sederhana tanpa rig adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "glTF"
+        },
+        {
+          "id": "B",
+          "text": "GLB"
+        },
+        {
+          "id": "C",
+          "text": "FBX"
+        },
+        {
+          "id": "D",
+          "text": "OBJ"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "OBJ biasanya digunakan untuk mesh statis sederhana. FBX lebih umum saat rig atau animasi juga perlu dipindahkan."
+    },
+    {
+      "id": "class-q31",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 31,
+      "type": "single",
+      "prompt": "Mesh yang terlalu berat pada game dapat menyebabkan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FPS turun dan penggunaan memori meningkat"
+        },
+        {
+          "id": "B",
+          "text": "Waktu render GPU berkurang"
+        },
+        {
+          "id": "C",
+          "text": "Ukuran tekstur mengecil otomatis"
+        },
+        {
+          "id": "D",
+          "text": "FPS naik"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Lebih banyak geometri menambah kerja GPU dan pemakaian memori. Dampaknya dapat berupa frame time lebih tinggi dan FPS turun."
+    },
+    {
+      "id": "class-q34",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 34,
+      "type": "single",
+      "prompt": "Modular modeling paling cocok untuk membuat ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sculpting wajah"
+        },
+        {
+          "id": "B",
+          "text": "Environment yang memakai bagian berulang"
+        },
+        {
+          "id": "C",
+          "text": "Rigging"
+        },
+        {
+          "id": "D",
+          "text": "Karakter organik"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Modular modeling membangun environment dari bagian yang dapat dipakai ulang, misalnya dinding, lantai, jendela, atau pipa."
+    },
+    {
+      "id": "class-q41",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 41,
+      "type": "single",
+      "prompt": "Untuk memindahkan detail permukaan dari high-poly ke tekstur agar low-poly tetap ringan, map yang paling sesuai adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Normal map"
+        },
+        {
+          "id": "B",
+          "text": "Mirror modifier"
+        },
+        {
+          "id": "C",
+          "text": "Bevel modifier"
+        },
+        {
+          "id": "D",
+          "text": "Subdivision Surface"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Normal map menyimpan arah permukaan untuk memberi ilusi detail shading pada mesh low-poly, tanpa menambah polygon."
+    },
+    {
+      "id": "class-q46",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 46,
+      "type": "single",
+      "prompt": "Pernyataan yang benar tentang polygon budget adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cukup dievaluasi di Blender"
+        },
+        {
+          "id": "B",
+          "text": "Ditentukan per kategori aset sebelum produksi dan dievaluasi di engine"
+        },
+        {
+          "id": "C",
+          "text": "Ditentukan setelah produksi selesai"
+        },
+        {
+          "id": "D",
+          "text": "Sama untuk mobile, PC, dan console"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Budget ditetapkan sesuai kategori aset dan platform. Performa akhirnya perlu diuji di engine/perangkat target."
+    },
+    {
+      "id": "class-q47",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 47,
+      "type": "single",
+      "prompt": "Dalam workflow high-poly ke low-poly, setelah UV unwrap low-poly dilakukan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ekspor langsung"
+        },
+        {
+          "id": "B",
+          "text": "Bake normal map dan AO"
+        },
+        {
+          "id": "C",
+          "text": "Weight painting"
+        },
+        {
+          "id": "D",
+          "text": "Rigging"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Setelah low-poly memiliki UV, detail high-poly dapat diproyeksikan dan disimpan sebagai normal map/AO."
+    },
+    {
+      "id": "class-q49",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 49,
+      "type": "single",
+      "prompt": "Perbedaan sistem koordinat yang disebutkan antara Blender dan game engine pada umumnya adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blender Y-up; engine Z-up"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya Z-up"
+        },
+        {
+          "id": "C",
+          "text": "Blender Z-up; engine umumnya Y-up"
+        },
+        {
+          "id": "D",
+          "text": "Keduanya Y-up"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Materi menyebut Blender memakai Z-up dan banyak engine memakai Y-up. Atur sumbu Forward/Up ketika ekspor/impor."
+    },
+    {
+      "id": "class-q50",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 50,
+      "type": "single",
+      "prompt": "Texture atlas dan trim sheet bertujuan antara lain untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghilangkan kebutuhan UV"
+        },
+        {
+          "id": "B",
+          "text": "Menambah jumlah bone"
+        },
+        {
+          "id": "C",
+          "text": "Mengurangi draw call dengan memakai area texture bersama"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah texture menjadi resolusi non-power-of-two"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Atlas dan trim sheet memungkinkan banyak permukaan memakai satu texture/material, sehingga draw call dapat dikurangi."
+    },
+    {
+      "id": "class-q58",
+      "module": "game",
+      "source": "classroom",
+      "sourceNumber": 58,
+      "type": "single",
+      "prompt": "Transisi antar-animasi karakter di game engine diatur melalui ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Animator Controller atau state machine"
+        },
+        {
+          "id": "B",
+          "text": "Decimate modifier"
+        },
+        {
+          "id": "C",
+          "text": "Bake normal map"
+        },
+        {
+          "id": "D",
+          "text": "Texture atlas"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Animator Controller/state machine mengatur perpindahan clip berdasarkan kondisi atau parameter seperti kecepatan dan input pemain."
+    },
+    {
+      "id": "practice-game-01",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Tim sudah menetapkan referensi dan batas polygon. Langkah modeling berikutnya adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Blockout bentuk utama"
+        },
+        {
+          "id": "B",
+          "text": "Weight paint"
+        },
+        {
+          "id": "C",
+          "text": "Buat semua texture final"
+        },
+        {
+          "id": "D",
+          "text": "Build game"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Blockout menguji ukuran dan siluet dasar dengan primitive sebelum detail dikerjakan."
+    },
+    {
+      "id": "practice-game-02",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Pemain melihat pohon dari jauh. Versi LOD yang sesuai sebaiknya ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memiliki detail lebih tinggi dari LOD0"
+        },
+        {
+          "id": "B",
+          "text": "Memakai lebih sedikit detail/polygon daripada LOD0"
+        },
+        {
+          "id": "C",
+          "text": "Tidak memakai material"
+        },
+        {
+          "id": "D",
+          "text": "Memiliki rig lebih rumit"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Objek jauh tampak lebih kecil di layar, sehingga versi mesh yang lebih sederhana biasanya cukup."
+    },
+    {
+      "id": "practice-game-03",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Mengapa polygon budget untuk mobile dan PC dapat berbeda?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Perangkat dan jumlah objek yang tampil memiliki batas performa berbeda"
+        },
+        {
+          "id": "B",
+          "text": "Warna material berbeda"
+        },
+        {
+          "id": "C",
+          "text": "UV hanya berlaku di PC"
+        },
+        {
+          "id": "D",
+          "text": "Mobile tidak merender bayangan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Kemampuan GPU dan memori berbeda. Budget juga dipengaruhi jarak kamera dan banyaknya aset yang terlihat bersamaan."
+    },
+    {
+      "id": "practice-game-04",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Banyak objek memakai material dan texture yang sama. Teknik yang dapat menurunkan draw call adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Texture atlas"
+        },
+        {
+          "id": "B",
+          "text": "Tambah material unik untuk tiap objek"
+        },
+        {
+          "id": "C",
+          "text": "Tambah polygon"
+        },
+        {
+          "id": "D",
+          "text": "Gandakan kamera"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Atlas mengemas beberapa gambar ke satu texture sehingga lebih banyak bagian dapat berbagi material dan batch."
+    },
+    {
+      "id": "practice-game-05",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Texture untuk aset game sebaiknya dikompresi karena ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengurangi memori dan ukuran data yang dibutuhkan"
+        },
+        {
+          "id": "B",
+          "text": "Menambah jumlah vertex"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah object menjadi group"
+        },
+        {
+          "id": "D",
+          "text": "Menghilangkan kebutuhan normal"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Texture dapat memakan banyak memori. Kompresi dan resolusi yang tepat membantu memenuhi batas platform."
+    },
+    {
+      "id": "practice-game-06",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "UV seam sebaiknya ditempatkan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Di tempat tersembunyi atau transisi bentuk yang alami"
+        },
+        {
+          "id": "B",
+          "text": "Di tengah wajah yang paling terlihat"
+        },
+        {
+          "id": "C",
+          "text": "Hanya pada vertex yang belum dipilih"
+        },
+        {
+          "id": "D",
+          "text": "Pada titik origin"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Seam membuka mesh menjadi bidang 2D. Menempatkannya di area tersembunyi membantu mengurangi bekas sambungan yang tampak."
+    },
+    {
+      "id": "practice-game-07",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa tujuan bake normal dan AO dari high-poly ke low-poly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membawa detail visual ke texture agar mesh akhir tetap ringan"
+        },
+        {
+          "id": "B",
+          "text": "Menambah skeleton"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah sumbu koordinat"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus UV"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Bake memproyeksikan detail permukaan high-poly ke texture low-poly. Mesh akhir memakai lebih sedikit polygon."
+    },
+    {
+      "id": "practice-game-08",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Karakter dengan rig dan animasi akan diekspor ke engine umum. Format yang sering dipakai adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FBX"
+        },
+        {
+          "id": "B",
+          "text": "TXT"
+        },
+        {
+          "id": "C",
+          "text": "PNG"
+        },
+        {
+          "id": "D",
+          "text": "OBJ selalu satu-satunya pilihan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "FBX umum digunakan untuk memindahkan mesh bersama rig dan animasi. Periksa pengaturan ekspor sesuai engine."
+    },
+    {
+      "id": "practice-game-09",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Aset tampak berputar 90° setelah diimpor. Hal pertama yang perlu diperiksa adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Forward/Up axis dan transform"
+        },
+        {
+          "id": "B",
+          "text": "Warna alpha"
+        },
+        {
+          "id": "C",
+          "text": "Nama storyboard"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah frame render still"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Blender dan engine dapat memakai orientasi sumbu berbeda. Forward/Up axes dan transform perlu diselaraskan saat ekspor/impor."
+    },
+    {
+      "id": "practice-game-10",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Mengapa face tersembunyi di dalam model kadang dihapus?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengurangi geometri yang tidak pernah terlihat"
+        },
+        {
+          "id": "B",
+          "text": "Membuat mesh lebih transparan"
+        },
+        {
+          "id": "C",
+          "text": "Menambah draw call"
+        },
+        {
+          "id": "D",
+          "text": "Membuat texture lebih besar"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Face yang tidak terlihat dari luar menghabiskan geometri tanpa menambah tampilan; penghapusan perlu tetap menjaga mesh valid."
+    },
+    {
+      "id": "practice-game-11",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Game harus menampilkan banyak frame setiap detik. Ini berarti aset perlu ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memenuhi batas waktu frame pada perangkat target"
+        },
+        {
+          "id": "B",
+          "text": "Dirender hanya satu kali"
+        },
+        {
+          "id": "C",
+          "text": "Selalu menggunakan high-poly"
+        },
+        {
+          "id": "D",
+          "text": "Tidak memakai texture"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Real-time rendering memiliki anggaran waktu per frame. Aset berat dapat menghambat FPS."
+    },
+    {
+      "id": "practice-game-12",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Dalam PBR, map yang biasanya menyimpan informasi kekasaran permukaan adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Roughness"
+        },
+        {
+          "id": "B",
+          "text": "Armature"
+        },
+        {
+          "id": "C",
+          "text": "LOD"
+        },
+        {
+          "id": "D",
+          "text": "Gobo"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Roughness map mengatur seberapa tajam atau menyebar pantulan permukaan."
+    },
+    {
+      "id": "practice-game-13",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Karakter ingin menggerakkan tangan dengan memutar bahu lalu siku satu per satu. Ini contoh ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FK"
+        },
+        {
+          "id": "B",
+          "text": "IK"
+        },
+        {
+          "id": "C",
+          "text": "AO"
+        },
+        {
+          "id": "D",
+          "text": "LOD"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Forward Kinematics menggerakkan rantai dari parent ke child, misalnya bahu lalu siku."
+    },
+    {
+      "id": "practice-game-14",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "State machine memilih animasi lari saat parameter speed melewati nilai tertentu. Komponen yang mengatur transisi ini adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Animator Controller/state machine"
+        },
+        {
+          "id": "B",
+          "text": "Texture atlas"
+        },
+        {
+          "id": "C",
+          "text": "Mirror modifier"
+        },
+        {
+          "id": "D",
+          "text": "UV map"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "State machine berpindah antar-animasi berdasarkan parameter/kondisi seperti speed atau input."
+    },
+    {
+      "id": "practice-game-15",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Untuk membandingkan apakah optimasi benar-benar meningkatkan performa, ukur ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "FPS/frame time, draw call, triangle, dan memori"
+        },
+        {
+          "id": "B",
+          "text": "Hanya warna material"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah scene di Blender"
+        },
+        {
+          "id": "D",
+          "text": "Jumlah storyboard"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Metrik ini menggambarkan biaya rendering dan memori. Perbandingan dilakukan pada kondisi uji yang sama."
+    },
+    {
+      "id": "practice-game-16",
+      "module": "game",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Saat membuat aset untuk VR, keputusan yang paling penting adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menjaga visual yang cukup baik sambil mempertahankan frame rate stabil dan responsif"
+        },
+        {
+          "id": "B",
+          "text": "Memakai detail maksimum pada seluruh mesh"
+        },
+        {
+          "id": "C",
+          "text": "Mengabaikan skala"
+        },
+        {
+          "id": "D",
+          "text": "Menilai aset hanya dari screenshot di Blender"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "VR memerlukan respons real-time yang stabil. Detail perlu dipilih sesuai jarak pandang dan perangkat tujuan."
+    }
+  ]
+}

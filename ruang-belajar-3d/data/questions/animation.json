@@ -1,0 +1,713 @@
+{
+  "module": "animation",
+  "questions": [
+    {
+      "id": "class-q15",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 15,
+      "type": "single",
+      "prompt": "Tahap yang menetapkan parameter ide sehingga menjadi fondasi dan struktur karya akhir adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Concept development"
+        },
+        {
+          "id": "B",
+          "text": "Texturing"
+        },
+        {
+          "id": "C",
+          "text": "Music"
+        },
+        {
+          "id": "D",
+          "text": "Editing"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Concept development menetapkan batas dan arah proyek, seperti durasi, gaya, audiens, karakter, dan kebutuhan output."
+    },
+    {
+      "id": "class-q17",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 17,
+      "type": "single",
+      "prompt": "Proses memadukan footage live-action dengan gambar CG, termasuk mengganti blue/green screen dan menambah efek ledakan, disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Storyboarding"
+        },
+        {
+          "id": "B",
+          "text": "Modeling"
+        },
+        {
+          "id": "C",
+          "text": "Rigging"
+        },
+        {
+          "id": "D",
+          "text": "Compositing dan special FX"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Compositing menggabungkan beberapa layer gambar, footage live-action, CG, dan efek agar menjadi satu shot."
+    },
+    {
+      "id": "class-q32",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 32,
+      "type": "single",
+      "prompt": "Manakah yang BUKAN metode animasi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Objek mengikuti lintasan spline"
+        },
+        {
+          "id": "B",
+          "text": "Box modeling"
+        },
+        {
+          "id": "C",
+          "text": "Keyframe animation"
+        },
+        {
+          "id": "D",
+          "text": "Motion capture"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Box modeling adalah teknik membuat model dari bentuk dasar. Spline, keyframe, dan motion capture adalah cara menghasilkan gerakan."
+    },
+    {
+      "id": "class-q44",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 44,
+      "type": "single",
+      "prompt": "Apa nama proses/sistem yang menyiapkan gerak berbasis tulang pada karakter Blender?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rigging"
+        },
+        {
+          "id": "B",
+          "text": "Texturing"
+        },
+        {
+          "id": "C",
+          "text": "Shading"
+        },
+        {
+          "id": "D",
+          "text": "Sculpting"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Rigging menyiapkan armature, bone, kontrol, dan hubungan yang memungkinkan karakter digerakkan. Mesh kemudian dihubungkan lewat skinning/weights."
+    },
+    {
+      "id": "class-q45",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 45,
+      "type": "single",
+      "prompt": "Hubungan CGI dan 3D animation menurut materi adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "3D animation muncul lebih dulu daripada CGI"
+        },
+        {
+          "id": "B",
+          "text": "Keduanya memakai teknik dan metode yang sama, dengan penggunaan berbeda"
+        },
+        {
+          "id": "C",
+          "text": "CGI hanya untuk film; animasi 3D hanya untuk game"
+        },
+        {
+          "id": "D",
+          "text": "CGI memakai teknik gambar tangan"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Materi menyatakan CGI dan animasi 3D memakai teknik/metode yang sama; istilahnya menggambarkan konteks penggunaan imagery yang dihasilkan komputer."
+    },
+    {
+      "id": "class-q55",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 55,
+      "type": "single",
+      "prompt": "Animation pipeline adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sistem orang, hardware, dan software yang bekerja dalam urutan serta waktu tertentu untuk menghasilkan aset animasi"
+        },
+        {
+          "id": "B",
+          "text": "Format file khusus animasi"
+        },
+        {
+          "id": "C",
+          "text": "Jenis render engine"
+        },
+        {
+          "id": "D",
+          "text": "Kumpulan keyframe"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Pipeline menyelaraskan orang, perangkat, dan urutan kerja agar aset animasi selesai sesuai waktu produksi."
+    },
+    {
+      "id": "class-q61",
+      "module": "animation",
+      "source": "classroom",
+      "sourceNumber": 61,
+      "type": "single",
+      "prompt": "Apa arti Bake dalam konteks simulasi atau animasi Blender?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menyimpan file proyek"
+        },
+        {
+          "id": "B",
+          "text": "Menyimpan hasil simulasi/animasi ke cache"
+        },
+        {
+          "id": "C",
+          "text": "Menggabungkan objek"
+        },
+        {
+          "id": "D",
+          "text": "Menambahkan suara"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Bake menyimpan hasil hitungan simulasi atau animasi ke cache agar playback/render dapat memakai hasil yang sudah dihitung."
+    },
+    {
+      "id": "practice-animation-01",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Urutan pipeline animasi yang benar adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Post-production → pre-production → production"
+        },
+        {
+          "id": "B",
+          "text": "Pre-production → production → post-production"
+        },
+        {
+          "id": "C",
+          "text": "Modeling → konsep → storyboard"
+        },
+        {
+          "id": "D",
+          "text": "Render → rig → ide"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Proyek direncanakan dulu, aset dan animasi diproduksi, lalu hasilnya dipoles dan disunting di post-production."
+    },
+    {
+      "id": "practice-animation-02",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Storyboard membantu tim merencanakan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urutan kejadian dan hubungan suara/narasi dengan visual"
+        },
+        {
+          "id": "B",
+          "text": "Jumlah polygon final"
+        },
+        {
+          "id": "C",
+          "text": "UV channel packing"
+        },
+        {
+          "id": "D",
+          "text": "Cache simulasi"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Storyboard memperlihatkan apa yang terjadi lebih dulu dan berikutnya, serta bagaimana visual berinteraksi dengan narasi atau suara."
+    },
+    {
+      "id": "practice-animation-03",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Seorang animator ingin karakter dapat menekuk siku. Persiapan tulang dan kontrol termasuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rigging"
+        },
+        {
+          "id": "B",
+          "text": "Compositing"
+        },
+        {
+          "id": "C",
+          "text": "UV unwrapping"
+        },
+        {
+          "id": "D",
+          "text": "Denoising"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Rigging membuat skeleton dan kontrol yang dipakai animator untuk menggerakkan karakter."
+    },
+    {
+      "id": "practice-animation-04",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Weight painting digunakan untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menentukan pengaruh bone pada bagian mesh"
+        },
+        {
+          "id": "B",
+          "text": "Membuat texture atlas"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur camera lens"
+        },
+        {
+          "id": "D",
+          "text": "Mencampur footage"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Weights menentukan vertex mana yang mengikuti bone dan seberapa kuat pengaruhnya."
+    },
+    {
+      "id": "practice-animation-05",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Animator menyimpan posisi objek pada frame 1 dan frame 30, lalu Blender membuat perpindahan di antaranya. Ini adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keyframe animation"
+        },
+        {
+          "id": "B",
+          "text": "Retopology"
+        },
+        {
+          "id": "C",
+          "text": "Gobo lighting"
+        },
+        {
+          "id": "D",
+          "text": "Texture baking"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Keyframe menyimpan nilai pada waktu tertentu; interpolasi membentuk perubahan di antara keyframe."
+    },
+    {
+      "id": "practice-animation-06",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Data motion capture biasanya digunakan dengan cara ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diterapkan pada rig karakter"
+        },
+        {
+          "id": "B",
+          "text": "Diubah menjadi alpha map"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus semua keyframe"
+        },
+        {
+          "id": "D",
+          "text": "Mengatur UV seam"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Motion capture merekam gerak, lalu data dapat dipetakan ke skeleton/rig karakter."
+    },
+    {
+      "id": "practice-animation-07",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Objek yang harus bergerak mengikuti jalur kurva paling tepat dianimasikan dengan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Spline/path animation"
+        },
+        {
+          "id": "B",
+          "text": "Bump mapping"
+        },
+        {
+          "id": "C",
+          "text": "Box modeling"
+        },
+        {
+          "id": "D",
+          "text": "Retopology"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Spline menyediakan lintasan; objek dapat mengikuti perubahan posisi dan arah sepanjang kurva."
+    },
+    {
+      "id": "practice-animation-08",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Footage green screen digabung dengan karakter CG pada tahap ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Compositing"
+        },
+        {
+          "id": "B",
+          "text": "Sculpting"
+        },
+        {
+          "id": "C",
+          "text": "UV mapping"
+        },
+        {
+          "id": "D",
+          "text": "Blocking"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Compositing menyatukan footage dan elemen CG, termasuk keying green screen."
+    },
+    {
+      "id": "practice-animation-09",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa perbedaan render still dan render animation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Still menghasilkan satu gambar; animation menghasilkan banyak frame berurutan"
+        },
+        {
+          "id": "B",
+          "text": "Still memerlukan rig; animation tidak"
+        },
+        {
+          "id": "C",
+          "text": "Still hanya untuk UV"
+        },
+        {
+          "id": "D",
+          "text": "Tidak ada perbedaan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Animasi tersusun dari frame-frame yang diputar berurutan. Satu still hanya memiliki satu frame gambar."
+    },
+    {
+      "id": "practice-animation-10",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Menentukan target audiens dan gaya visual sebelum modeling paling tepat dilakukan di ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pre-production / concept development"
+        },
+        {
+          "id": "B",
+          "text": "Compositing"
+        },
+        {
+          "id": "C",
+          "text": "Texture baking"
+        },
+        {
+          "id": "D",
+          "text": "Final output"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Keputusan proyek seperti audiens, gaya, durasi dan kebutuhan karakter menjadi fondasi sebelum produksi."
+    },
+    {
+      "id": "practice-animation-11",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Animasi berdurasi 4 detik dibuat pada 24 fps. Berapa frame yang perlu dirender?",
+      "options": [
+        {
+          "id": "A",
+          "text": "24"
+        },
+        {
+          "id": "B",
+          "text": "48"
+        },
+        {
+          "id": "C",
+          "text": "96"
+        },
+        {
+          "id": "D",
+          "text": "240"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Jumlah frame = durasi × frame rate = 4 × 24 = 96 frame."
+    },
+    {
+      "id": "practice-animation-12",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Film dibuat dengan memotret objek nyata sedikit demi sedikit lalu menggabungkan fotonya. Teknik ini disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop motion"
+        },
+        {
+          "id": "B",
+          "text": "Normal mapping"
+        },
+        {
+          "id": "C",
+          "text": "Orthographic render"
+        },
+        {
+          "id": "D",
+          "text": "Rigging"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Stop motion merekam objek fisik dalam pose kecil yang berubah di setiap foto."
+    },
+    {
+      "id": "practice-animation-13",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Teknik menggambar gerak dengan mengikuti footage live-action sebagai acuan disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rotoscope"
+        },
+        {
+          "id": "B",
+          "text": "Gouraud shading"
+        },
+        {
+          "id": "C",
+          "text": "Texture atlas"
+        },
+        {
+          "id": "D",
+          "text": "Subdivision"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Rotoscoping menggunakan footage sebagai referensi untuk menggambar atau menganimasikan gerak."
+    },
+    {
+      "id": "practice-animation-14",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Pilih simulasi yang tepat untuk kain bendera yang tertiup angin.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cloth"
+        },
+        {
+          "id": "B",
+          "text": "Rigid body"
+        },
+        {
+          "id": "C",
+          "text": "UV mapping"
+        },
+        {
+          "id": "D",
+          "text": "Normal baking"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Cloth simulation menghitung gerak kain berdasarkan sifat fisik dan gaya seperti angin."
+    },
+    {
+      "id": "practice-animation-15",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Setelah mengubah pengaturan simulasi, hasil cache lama masih tampak. Langkah yang masuk akal adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bake ulang cache simulasi"
+        },
+        {
+          "id": "B",
+          "text": "Ubah focal length"
+        },
+        {
+          "id": "C",
+          "text": "Tambah UV seam"
+        },
+        {
+          "id": "D",
+          "text": "Ganti material ke alpha"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Cache lama menyimpan hasil hitungan sebelumnya. Perubahan parameter biasanya memerlukan cache yang diperbarui."
+    },
+    {
+      "id": "practice-animation-16",
+      "module": "animation",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "multiple",
+      "difficulty": "medium",
+      "prompt": "Pilih semua arti kata bake yang benar.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bake simulasi menyimpan hasil hitungan ke cache"
+        },
+        {
+          "id": "B",
+          "text": "Bake normal map menyimpan informasi arah permukaan ke texture"
+        },
+        {
+          "id": "C",
+          "text": "Keduanya selalu mengubah mesh dengan cara yang sama"
+        },
+        {
+          "id": "D",
+          "text": "Konteks penggunaan menentukan jenis bake"
+        }
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "explanation": "Bake adalah istilah umum untuk menyimpan hasil perhitungan. Simulasi/cache dan normal-map baking memiliki data serta tujuan yang berbeda."
+    }
+  ]
+}

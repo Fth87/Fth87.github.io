@@ -1,0 +1,891 @@
+{
+  "module": "modeling",
+  "questions": [
+    {
+      "id": "class-q02",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 2,
+      "type": "single",
+      "prompt": "Tantangan utama pemula dalam modeling 3D biasanya adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Memahami ruang dan topologi"
+        },
+        {
+          "id": "B",
+          "text": "Lighting"
+        },
+        {
+          "id": "C",
+          "text": "Texturing"
+        },
+        {
+          "id": "D",
+          "text": "Rendering"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Pemula perlu memahami bentuk dalam ruang 3D dan bagaimana vertex, edge, serta face tersusun. Teknik lighting dan render penting, tetapi bergantung pada model yang dibangun."
+    },
+    {
+      "id": "class-q05",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 5,
+      "type": "single",
+      "prompt": "Mirror Modifier berguna untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Melunakkan objek"
+        },
+        {
+          "id": "B",
+          "text": "Mengurangi polygon secara otomatis"
+        },
+        {
+          "id": "C",
+          "text": "Membuat objek simetris"
+        },
+        {
+          "id": "D",
+          "text": "Menggandakan objek melingkar"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Mirror menyalin geometri melewati bidang/sumbu. Modeling satu sisi lalu mencerminkannya mempercepat pembuatan bentuk simetris."
+    },
+    {
+      "id": "class-q06",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 6,
+      "type": "single",
+      "prompt": "Salah satu metode yang dapat digunakan untuk membuat efek ketinggian seperti permukaan bumi adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fractals"
+        },
+        {
+          "id": "B",
+          "text": "Multiple Maps"
+        },
+        {
+          "id": "C",
+          "text": "NURBS"
+        },
+        {
+          "id": "D",
+          "text": "UV Mapping"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Fractal membentuk pola dengan mengulang bentuk pada skala yang lebih kecil. Pada materi, ini disebut salah satu metode membangun variasi permukaan terrain."
+    },
+    {
+      "id": "class-q08",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 8,
+      "type": "single",
+      "prompt": "Polygon atau NURBS yang dimodifikasi sehingga membentuk seperti permukaan bumi disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cloud"
+        },
+        {
+          "id": "B",
+          "text": "Water"
+        },
+        {
+          "id": "C",
+          "text": "Sun"
+        },
+        {
+          "id": "D",
+          "text": "Terrain"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Terrain adalah permukaan 3D yang dibentuk untuk mewakili tanah atau permukaan bumi."
+    },
+    {
+      "id": "class-q09",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 9,
+      "type": "single",
+      "prompt": "Apa yang terjadi jika kamu tidak membuat group pada objek SketchUp sebelum menggabungkannya?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Objek akan otomatis tersimpan"
+        },
+        {
+          "id": "B",
+          "text": "Objek akan tetap terpisah"
+        },
+        {
+          "id": "C",
+          "text": "Objek akan hilang"
+        },
+        {
+          "id": "D",
+          "text": "Geometri dapat saling menempel dan sulit dipisahkan"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Geometri SketchUp yang tidak dikelompokkan dapat menempel atau saling memengaruhi saat diedit. Group/component menjaga bagian model tetap terpisah dan mudah dipilih."
+    },
+    {
+      "id": "class-q11",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 11,
+      "type": "single",
+      "prompt": "Mode Blender yang digunakan untuk mengedit vertex, edge, dan face adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sculpt Mode"
+        },
+        {
+          "id": "B",
+          "text": "Layout Mode"
+        },
+        {
+          "id": "C",
+          "text": "Edit Mode"
+        },
+        {
+          "id": "D",
+          "text": "Object Mode"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Edit Mode memberi akses langsung ke komponen mesh. Object Mode mengatur objek sebagai satu kesatuan."
+    },
+    {
+      "id": "class-q12",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 12,
+      "type": "single",
+      "prompt": "Retopology dilakukan untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah detail sculpt"
+        },
+        {
+          "id": "B",
+          "text": "Menambah texture"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur kamera"
+        },
+        {
+          "id": "D",
+          "text": "Membuat ulang mesh yang lebih rapi"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "Retopology membangun mesh baru di atas bentuk lama agar topology dan jumlah polygon lebih terkontrol, misalnya setelah sculpting."
+    },
+    {
+      "id": "class-q22",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 22,
+      "type": "single",
+      "prompt": "Fungsi utama Extrude (E) adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membulatkan edge"
+        },
+        {
+          "id": "B",
+          "text": "Menyalin dan menarik geometri"
+        },
+        {
+          "id": "C",
+          "text": "Memotong objek"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus face"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Extrude memperpanjang atau menarik face/edge/vertex sambil membentuk geometri baru yang terhubung."
+    },
+    {
+      "id": "class-q29",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 29,
+      "type": "single",
+      "prompt": "Apa fungsi Push/Pull di SketchUp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengatur warna"
+        },
+        {
+          "id": "B",
+          "text": "Mengubah permukaan 2D menjadi volume 3D"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus objek"
+        },
+        {
+          "id": "D",
+          "text": "Memutar objek"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Push/Pull menarik face untuk menambah atau mengurangi volume. Contohnya, persegi panjang dapat ditarik menjadi balok."
+    },
+    {
+      "id": "class-q36",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 36,
+      "type": "single",
+      "prompt": "Apa fungsi Sculpt Mode?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat animasi"
+        },
+        {
+          "id": "B",
+          "text": "Membentuk objek secara organik"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur pencahayaan"
+        },
+        {
+          "id": "D",
+          "text": "Menambahkan tekstur"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Sculpt Mode memakai brush untuk mendorong, menarik, atau meratakan permukaan. Ini cocok untuk bentuk organik."
+    },
+    {
+      "id": "class-q38",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 38,
+      "type": "single",
+      "prompt": "Apa fungsi modifier Subdivision Surface?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghaluskan permukaan objek"
+        },
+        {
+          "id": "B",
+          "text": "Menambahkan tekstur"
+        },
+        {
+          "id": "C",
+          "text": "Menghapus objek"
+        },
+        {
+          "id": "D",
+          "text": "Menggabungkan objek"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Subdivision menambah pembagian permukaan dan menghaluskan bentuk. Edge pendukung dapat dipakai untuk menjaga sudut tertentu tetap tegas."
+    },
+    {
+      "id": "class-q39",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 39,
+      "type": "single",
+      "prompt": "Topologi mesh yang baik untuk proses modeling umumnya ditandai dengan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Banyak triangulasi di semua area"
+        },
+        {
+          "id": "B",
+          "text": "Banyak n-gon"
+        },
+        {
+          "id": "C",
+          "text": "Dominasi quad dan edge flow yang teratur"
+        },
+        {
+          "id": "D",
+          "text": "Bentuk acak"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Quad memudahkan kontrol edge flow dan deformasi. Triangle dapat digunakan pada area datar, tetapi triangulasi berlebihan dan n-gon kompleks menyulitkan pengeditan."
+    },
+    {
+      "id": "class-q59",
+      "module": "modeling",
+      "source": "classroom",
+      "sourceNumber": 59,
+      "type": "single",
+      "prompt": "Alat SketchUp untuk melihat model dari berbagai sudut adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paint Bucket"
+        },
+        {
+          "id": "B",
+          "text": "Orbit"
+        },
+        {
+          "id": "C",
+          "text": "Rectangle"
+        },
+        {
+          "id": "D",
+          "text": "Select"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Orbit mengubah sudut pandang kamera/workspace di sekitar model. Ia tidak mengubah geometri objek."
+    },
+    {
+      "id": "practice-modeling-01",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Komponen mesh yang menjadi titik pertemuan beberapa edge disebut ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vertex"
+        },
+        {
+          "id": "B",
+          "text": "Face"
+        },
+        {
+          "id": "C",
+          "text": "UV island"
+        },
+        {
+          "id": "D",
+          "text": "Material slot"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Vertex adalah titik pada mesh. Edge menghubungkan vertex, sedangkan face mengisi area di antara edge."
+    },
+    {
+      "id": "practice-modeling-02",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Mengapa quad sering dipilih untuk modeling karakter?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu mengurangi jumlah material"
+        },
+        {
+          "id": "B",
+          "text": "Membuat edge flow dan deformasi lebih mudah dikendalikan"
+        },
+        {
+          "id": "C",
+          "text": "Menghilangkan kebutuhan rig"
+        },
+        {
+          "id": "D",
+          "text": "Mengubah model menjadi voxel"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Susunan quad cenderung membentuk alur edge yang lebih teratur. Ini membantu saat mesh dibentuk dan dideformasi di area sendi."
+    },
+    {
+      "id": "practice-modeling-03",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Kapan n-gon paling berisiko menimbulkan masalah?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pada face datar sederhana"
+        },
+        {
+          "id": "B",
+          "text": "Saat face melengkung/non-planar atau berada di area deformasi"
+        },
+        {
+          "id": "C",
+          "text": "Pada model tanpa material"
+        },
+        {
+          "id": "D",
+          "text": "Saat objek berada di Object Mode"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "N-gon kompleks dapat ditriangulasi dengan cara yang tidak diinginkan dan menimbulkan shading buruk, terutama pada permukaan non-planar atau deformasi."
+    },
+    {
+      "id": "practice-modeling-04",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Kamu ingin memindahkan satu objek secara keseluruhan tanpa memilih face satu per satu. Mode yang tepat adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Edit Mode"
+        },
+        {
+          "id": "B",
+          "text": "Sculpt Mode"
+        },
+        {
+          "id": "C",
+          "text": "Object Mode"
+        },
+        {
+          "id": "D",
+          "text": "UV Editing"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "Object Mode mengubah objek sebagai satu unit. Edit Mode dipakai untuk mengubah komponen mesh."
+    },
+    {
+      "id": "practice-modeling-05",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Modifier Mirror menghasilkan sisi yang sama pada sisi lain berdasarkan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Titik origin/bidang mirror dan sumbu yang dipilih"
+        },
+        {
+          "id": "B",
+          "text": "Warna material"
+        },
+        {
+          "id": "C",
+          "text": "Jumlah frame animasi"
+        },
+        {
+          "id": "D",
+          "text": "Resolusi render"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Mirror mencerminkan geometri terhadap origin/bidang mirror dan sumbu yang diaktifkan. Posisi origin dan clipping memengaruhi sambungan tengah."
+    },
+    {
+      "id": "practice-modeling-06",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa manfaat edge pendukung di dekat sudut saat memakai Subdivision Surface?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menambah transparansi"
+        },
+        {
+          "id": "B",
+          "text": "Menjaga sudut agar tidak terlalu membulat"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah UV menjadi 3D"
+        },
+        {
+          "id": "D",
+          "text": "Mengganti material"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Subdivision menghaluskan mesh. Edge pendukung yang berdekatan membatasi seberapa jauh sudut melembut."
+    },
+    {
+      "id": "practice-modeling-07",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Sculpt beresolusi tinggi akan dipakai sebagai dasar aset game ringan. Langkah yang paling tepat adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Retopology menjadi mesh yang terkontrol"
+        },
+        {
+          "id": "B",
+          "text": "Menambah lebih banyak subdivision"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah semua face menjadi n-gon"
+        },
+        {
+          "id": "D",
+          "text": "Menghapus UV"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Retopology menghasilkan mesh yang lebih ringan dan memiliki alur edge yang sesuai dengan siluet atau deformasi."
+    },
+    {
+      "id": "practice-modeling-08",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Saat face dipilih lalu ditarik keluar untuk membentuk dinding, tool yang digunakan adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inset"
+        },
+        {
+          "id": "B",
+          "text": "Extrude"
+        },
+        {
+          "id": "C",
+          "text": "Orbit"
+        },
+        {
+          "id": "D",
+          "text": "Paint Bucket"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Extrude memperpanjang face dan membuat sisi-sisi baru yang tersambung."
+    },
+    {
+      "id": "practice-modeling-09",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Apa perbedaan utama Group dan Join?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Group mengorganisasi objek; Join menyatukan objek menjadi satu objek mesh"
+        },
+        {
+          "id": "B",
+          "text": "Group mengubah mesh menjadi material"
+        },
+        {
+          "id": "C",
+          "text": "Join hanya mengubah sudut pandang"
+        },
+        {
+          "id": "D",
+          "text": "Keduanya selalu identik"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Group menjaga bagian-bagian tetap terorganisasi dan bisa diedit terpisah. Join menggabungkan objek ke satu objek; geometri tetap perlu diperiksa."
+    },
+    {
+      "id": "practice-modeling-10",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Untuk membuat koridor dari modul dinding dan jendela yang berulang, pendekatan yang paling efisien adalah ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Membuat setiap bagian unik dari awal"
+        },
+        {
+          "id": "B",
+          "text": "Modular modeling dengan komponen yang dipakai ulang"
+        },
+        {
+          "id": "C",
+          "text": "Sculpt semua dinding"
+        },
+        {
+          "id": "D",
+          "text": "Menggunakan alpha map sebagai satu-satunya geometri"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Modul berulang mempercepat penyusunan environment dan memudahkan perubahan yang konsisten."
+    },
+    {
+      "id": "practice-modeling-11",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Sculpt Mode paling sesuai ketika kamu ingin ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengecat tekstur pada UV"
+        },
+        {
+          "id": "B",
+          "text": "Membentuk permukaan organik dengan brush"
+        },
+        {
+          "id": "C",
+          "text": "Mengubah frame rate"
+        },
+        {
+          "id": "D",
+          "text": "Mengatur kamera panoramic"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Sculpting memanipulasi bentuk permukaan dengan brush, sehingga cocok untuk bentuk organik."
+    },
+    {
+      "id": "practice-modeling-12",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Pernyataan mana yang benar tentang low-poly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Selalu berarti model tanpa material"
+        },
+        {
+          "id": "B",
+          "text": "Mengurangi polygon sambil mempertahankan bentuk penting dari sudut pandang penggunaan"
+        },
+        {
+          "id": "C",
+          "text": "Tidak dapat dianimasikan"
+        },
+        {
+          "id": "D",
+          "text": "Harus memakai triangle saja"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Low-poly adalah keputusan jumlah geometri sesuai kebutuhan. Siluet dan bagian yang terlihat perlu dipertahankan."
+    },
+    {
+      "id": "practice-modeling-13",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Permukaan planar berarti ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Semua titik face berada pada satu bidang"
+        },
+        {
+          "id": "B",
+          "text": "Face tidak memiliki vertex"
+        },
+        {
+          "id": "C",
+          "text": "Model hanya memiliki satu polygon"
+        },
+        {
+          "id": "D",
+          "text": "Permukaan selalu transparan"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Face planar memiliki titik-titik yang berada pada bidang yang sama. Ini biasanya lebih mudah dirender dan ditriangulasi."
+    },
+    {
+      "id": "practice-modeling-14",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Operasi Boolean Difference paling tepat untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Menghaluskan objek"
+        },
+        {
+          "id": "B",
+          "text": "Mengurangi satu volume dari volume lain, misalnya membuat lubang"
+        },
+        {
+          "id": "C",
+          "text": "Membuat UV seam"
+        },
+        {
+          "id": "D",
+          "text": "Mencerminkan objek"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Difference mengurangi volume pemotong dari objek utama. Hasil topology tetap perlu diperiksa."
+    },
+    {
+      "id": "practice-modeling-15",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Pada heightfield, nilai tinggi biasanya dipakai untuk ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mengatur posisi vertikal permukaan terrain"
+        },
+        {
+          "id": "B",
+          "text": "Menentukan warna lampu"
+        },
+        {
+          "id": "C",
+          "text": "Mengatur jumlah bone"
+        },
+        {
+          "id": "D",
+          "text": "Memilih camera lens"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "Heightfield memetakan nilai ketinggian ke posisi permukaan. Nilai berbeda membentuk bukit, lembah, dan variasi terrain."
+    },
+    {
+      "id": "practice-modeling-16",
+      "module": "modeling",
+      "source": "practice",
+      "sourceNumber": null,
+      "type": "single",
+      "difficulty": "medium",
+      "prompt": "Di SketchUp, kamu ingin mengecek bagian belakang rumah dengan memutar tampilan. Gunakan ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Push/Pull"
+        },
+        {
+          "id": "B",
+          "text": "Orbit"
+        },
+        {
+          "id": "C",
+          "text": "Paint Bucket"
+        },
+        {
+          "id": "D",
+          "text": "Offset"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "Orbit memutar sudut pandang di sekitar model. Push/Pull mengubah geometri, bukan view."
+    }
+  ]
+}
