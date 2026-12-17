@@ -9,12 +9,12 @@
   const TYPE_LABELS = { single: 'Pilihan tunggal', multiple: 'Pilih beberapa', true_false: 'Benar / salah' };
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-  const state = { bank: [], attempt: [], answers: new Map(), flagged: new Set(), picked: new Set(), index: 0, reviewFilter: 'all', currentMaterial: 0 };
+  const state = { bank: [], attempt: [], answers: new Map(), checked: new Set(), feedback: 'end', flagged: new Set(), picked: new Set(), index: 0, reviewFilter: 'all', currentMaterial: 0 };
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const sorted = (a) => [...a].sort();
   const equalAnswers = (a, b) => sorted(a || []).join('|') === sorted(b || []).join('|');
   const labelModule = (id) => MODULES.find((m) => m.id === id)?.label || id;
-  const sourceLabel = (q) => q.source === 'classroom' ? `Kuis kelas · nomor ${q.sourceNumber}` : 'Latihan tambahan';
+  const sourceLabel = (q) => q.source === 'classroom' ? `Kuis kelas · nomor ${q.sourceNumber}` : `Latihan tambahan · nomor ${q.sourceNumber}`;
 
   async function loadBank() {
     const files = MODULES.map((m) => fetch(`./data/questions/${m.id}.json`).then((r) => {
@@ -96,7 +96,10 @@
     const questions = [...candidates];
     if (shuffle) questions.sort(() => Math.random() - .5);
     state.attempt = chosenIds.length ? questions : questions.slice(0, Math.min(Number($('#question-count').value) || 1, questions.length));
-    state.answers = new Map(); state.flagged = new Set(); state.index = 0;
+    state.answers = new Map();
+    state.checked.clear();
+    state.feedback = $('input[name="feedback"]:checked').value;
+    state.flagged = new Set(); state.index = 0;
     $('#form-error').hidden = true;
     $('#quiz-heading').textContent = `${state.attempt.length} soal`;
     const moduleIds = [...new Set(state.attempt.map((q) => q.module))];
@@ -115,16 +118,24 @@
     $('#flag-question').setAttribute('aria-pressed', String(state.flagged.has(q.id)));
     $('#flag-question').textContent = state.flagged.has(q.id) ? 'Ditandai untuk dicek' : 'Tandai untuk dicek';
     const inputType = q.type === 'multiple' ? 'checkbox' : 'radio';
-    $('#answer-list').innerHTML = q.options.map((option) => `<label class="answer-option"><input type="${inputType}" name="answer" value="${escapeHtml(option.id)}" ${saved.includes(option.id) ? 'checked' : ''}><span class="answer-letter">${escapeHtml(option.id)}</span><span>${escapeHtml(option.text)}</span></label>`).join('');
+    const checked = state.checked.has(q.id);
+    $('#answer-list').disabled = checked;
+    $('#answer-list').innerHTML = '<legend class="sr-only">Pilih jawaban</legend>' + q.options.map((option) => `<label class="answer-option"><input type="${inputType}" name="answer" value="${escapeHtml(option.id)}" ${saved.includes(option.id) ? 'checked' : ''}><span class="answer-letter">${escapeHtml(option.id)}</span><span>${escapeHtml(option.text)}</span></label>`).join('');
     $('#question-position').textContent = `${state.index + 1} / ${state.attempt.length}`;
     $('#previous-question').disabled = state.index === 0;
-    $('#next-question').textContent = state.index === state.attempt.length - 1 ? 'Selesai' : 'Berikutnya';
+    const feedback = $('#question-feedback');
+    feedback.hidden = !checked;
+    feedback.innerHTML = checked ? feedbackMarkup(q) : '';
+    const last = state.index === state.attempt.length - 1;
+    $('#next-question').textContent = last && !checked && state.feedback === 'immediate' && saved.length
+      ? 'Cek jawaban'
+      : last ? 'Selesai' : checked ? 'Lanjut ke soal berikutnya' : 'Berikutnya';
     $('#finish-prompt').hidden = true;
     renderQuestionNav();
   }
   function captureAnswer() {
     const q = state.attempt[state.index];
-    if (!q) return;
+    if (!q || state.checked.has(q.id)) return;
     state.answers.set(q.id, $$('input[name="answer"]:checked').map((input) => input.value));
   }
   function renderQuestionNav() {
@@ -147,18 +158,28 @@
     const percent = Math.round((right / total) * 100);
     $('#score-value').textContent = `${right} / ${total}`;
     $('#score-detail').textContent = `${percent}% benar`;
-    $('#result-summary').textContent = right === total ? 'Semua jawabanmu tepat. Lihat kembali penjelasannya untuk menguatkan konsep.' : `Periksa kembali jawaban yang belum tepat. Setiap soal dilengkapi penjelasan singkat.`;
+    $('#result-summary').textContent = right === total ? 'Semua jawabanmu tepat. Lihat kembali penjelasannya untuk menguatkan konsep.' : `Periksa kembali jawaban yang belum tepat. Baca pembahasan untuk meninjau konsepnya.`;
     renderReview('all'); showView('results');
   }
   function answerText(q, ids) {
     if (!ids?.length) return 'Belum dijawab';
     return ids.map((id) => q.options.find((o) => o.id === id)?.text || id).join('; ');
   }
+  function feedbackMarkup(q) {
+    const chosen = state.answers.get(q.id);
+    const correct = equalAnswers(chosen, q.answer);
+    const status = correct ? 'Benar' : chosen?.length ? 'Belum tepat' : 'Belum dijawab';
+    const detail = q.detail ? `<p>${escapeHtml(q.detail)}</p>` : '';
+    return `<p class="review-answer"><strong class="review-status ${correct ? 'is-correct' : ''}">${status}</strong></p>
+      <p class="review-answer"><strong>Jawabanmu</strong> · ${escapeHtml(answerText(q, chosen))}</p>
+      <p class="review-answer"><strong>Jawaban benar</strong> · ${escapeHtml(answerText(q, q.answer))}</p>
+      <div class="review-explanation"><strong>Pembahasan</strong><p>${escapeHtml(q.explanation)}</p>${detail}</div>`;
+  }
   function renderReview(filter) {
     state.reviewFilter = filter;
     $$('.filter-tab').forEach((tab) => tab.classList.toggle('is-active', tab.dataset.reviewFilter === filter));
     const items = state.attempt.map((q, index) => ({ q, index, correct: equalAnswers(state.answers.get(q.id), q.answer) })).filter((item) => filter === 'all' || (filter === 'wrong' ? !item.correct : item.correct));
-    $('#review-list').innerHTML = items.length ? items.map(({ q, index, correct }) => `<article class="review-card"><div class="review-head"><span class="review-number">Soal ${index + 1} · ${escapeHtml(labelModule(q.module))}</span><span class="review-status ${correct ? 'is-correct' : ''}">${correct ? 'Benar' : 'Perlu dipelajari'}</span><span class="origin-label">${escapeHtml(sourceLabel(q))}</span></div><h3>${escapeHtml(q.prompt)}</h3><p class="review-answer"><strong>Jawabanmu:</strong> ${escapeHtml(answerText(q, state.answers.get(q.id)))}</p><p class="review-answer"><strong>Jawaban benar:</strong> ${escapeHtml(answerText(q, q.answer))}</p><p class="review-explanation"><strong>Penjelasan:</strong> ${escapeHtml(q.explanation)}</p></article>`).join('') : '<p class="empty-picker">Tidak ada soal pada filter ini.</p>';
+    $('#review-list').innerHTML = items.length ? items.map(({ q, index }) => `<article class="review-card"><div class="review-head"><span class="review-number">Soal ${index + 1} · ${escapeHtml(labelModule(q.module))}</span><span class="origin-label">${escapeHtml(sourceLabel(q))}</span></div><h3>${escapeHtml(q.prompt)}</h3>${feedbackMarkup(q)}</article>`).join('') : '<p class="empty-picker">Tidak ada soal pada filter ini.</p>';
   }
   function renderMaterials() {
     $('#material-list').innerHTML = MODULES.map((m, index) => `<button type="button" class="material-choice ${index === state.currentMaterial ? 'is-active' : ''}" data-material-index="${index}">${escapeHtml(m.label)}<small>Materi ${String(index + 1).padStart(2, '0')}</small></button>`).join('');
@@ -189,9 +210,32 @@
   $('#clear-modules').addEventListener('click', () => { $$('input[name="module"]').forEach((el) => { el.checked = false; }); refreshPool(); });
   $('#pick-visible').addEventListener('click', () => { $$('.picker-item input').forEach((input) => { input.checked = true; state.picked.add(input.value); }); const n = state.picked.size; $('#picked-count').textContent = n ? `${n} nomor dipilih` : 'Belum ada nomor dipilih'; if (n) $('#question-count').value = String(n); });
   $('#unpick-visible').addEventListener('click', () => { $$('.picker-item input').forEach((input) => { input.checked = false; state.picked.delete(input.value); }); const n = state.picked.size; $('#picked-count').textContent = n ? `${n} nomor dipilih` : 'Belum ada nomor dipilih'; });
-  $('#answer-form').addEventListener('change', () => { captureAnswer(); renderQuestionNav(); });
+  $('#answer-form').addEventListener('change', () => {
+    captureAnswer();
+    renderQuestionNav();
+    if (state.feedback === 'immediate' && state.index === state.attempt.length - 1) {
+      const current = state.attempt[state.index];
+      $('#next-question').textContent = state.answers.get(current.id)?.length ? 'Cek jawaban' : 'Selesai';
+    }
+  });
   $('#previous-question').addEventListener('click', () => { captureAnswer(); if (state.index > 0) state.index--; renderQuestion(); });
-  $('#next-question').addEventListener('click', () => { captureAnswer(); if (state.index < state.attempt.length - 1) { state.index++; renderQuestion(); } else showFinishPrompt(); });
+  $('#next-question').addEventListener('click', () => {
+    captureAnswer();
+    const q = state.attempt[state.index];
+    if (state.feedback === 'immediate' && !state.checked.has(q.id) && state.answers.get(q.id)?.length) {
+      state.checked.add(q.id);
+      renderQuestion();
+      $('#question-feedback').focus();
+      return;
+    }
+    if (state.index === state.attempt.length - 1) {
+      showFinishPrompt();
+      return;
+    }
+    state.index++;
+    renderQuestion();
+    $('#question-prompt').focus();
+  });
   $('#flag-question').addEventListener('click', () => { const id = state.attempt[state.index].id; state.flagged.has(id) ? state.flagged.delete(id) : state.flagged.add(id); renderQuestion(); });
   $('#confirm-finish').addEventListener('click', finishQuiz);
   $('#keep-working').addEventListener('click', () => { $('#finish-prompt').hidden = true; });

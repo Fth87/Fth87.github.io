@@ -84,6 +84,14 @@
             </div>
           </details>
 
+          <fieldset class="form-section">
+            <legend>Kapan pembahasan ditampilkan?</legend>
+            <div class="choice-row">
+              <label class="check-option"><input type="radio" name="feedback" value="end" checked> Setelah latihan selesai</label>
+              <label class="check-option"><input type="radio" name="feedback" value="immediate"> Setiap kali menekan Berikutnya</label>
+            </div>
+            <p class="field-help">Di mode langsung, jawaban dikunci saat pembahasan muncul.</p>
+          </fieldset>
           <div class="form-footer">
             <label class="check-option shuffle-option"><input type="checkbox" id="shuffle-questions" checked><span>Acak urutan soal</span></label>
             <button class="button button-primary" type="submit" id="start-quiz" disabled>Mulai latihan</button>
@@ -101,7 +109,7 @@
             </dl>
             <a class="aside-link" href="#materi" data-open-materials>Buka materi belajar</a>
           </div>
-          <p class="source-note">Jawaban dan pembahasan muncul setelah kamu mengirim latihan.</p>
+          <p class="source-note">Pilih kapan kamu ingin melihat jawaban dan pembahasan.</p>
         </aside>
       </div>
     </section>
@@ -119,9 +127,10 @@
         </aside>
         <article class="question-panel" id="question-panel" aria-live="polite">
           <div class="question-meta"><span id="question-number">Soal 1</span><span id="question-origin" class="origin-label"></span><button class="flag-button" id="flag-question" type="button" aria-pressed="false">Tandai untuk dicek</button></div>
-          <h2 id="question-prompt">Memuat soal…</h2>
+          <h2 id="question-prompt" tabindex="-1">Memuat soal…</h2>
           <p class="selection-hint" id="selection-hint"></p>
           <form id="answer-form"><fieldset class="answer-list" id="answer-list"><legend class="sr-only">Pilih jawaban</legend></fieldset></form>
+          <section id="question-feedback" class="question-feedback" tabindex="-1" aria-label="Pembahasan soal" hidden></section>
           <div class="question-controls"><button class="button button-quiet" id="previous-question" type="button">Sebelumnya</button><span id="question-position">1 / 1</span><button class="button button-primary" id="next-question" type="button">Berikutnya</button></div>
           <div class="finish-prompt" id="finish-prompt" hidden>
             <p id="finish-message"></p><div><button class="button button-quiet" id="keep-working" type="button">Lanjutkan</button><button class="button button-primary" id="confirm-finish" type="button">Kirim jawaban</button></div>

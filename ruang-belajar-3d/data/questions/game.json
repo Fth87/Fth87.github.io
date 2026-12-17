@@ -29,7 +29,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Blockout menguji siluet, proporsi, dan volume utama sebelum detail dibuat. Ini mengurangi waktu yang terbuang pada bentuk yang belum benar."
+      "explanation": "Blockout menguji siluet, proporsi, dan volume utama sebelum detail dibuat. Ini mengurangi waktu yang terbuang pada bentuk yang belum benar.",
+      "detail": "Pakai cube atau cylinder untuk mengecek siluet, ukuran, dan perbandingan antarbagian. Jika proporsinya salah, lebih mudah mengubah bentuk sederhana sebelum UV, rigging, atau ekspor."
     },
     {
       "id": "class-q24",
@@ -59,7 +60,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "LOD0 adalah versi detail untuk objek dekat kamera. Level yang lebih jauh memakai mesh lebih sederhana; angka 50% di materi adalah panduan, bukan aturan universal."
+      "explanation": "LOD0 adalah versi detail untuk objek dekat kamera. Level yang lebih jauh memakai mesh lebih sederhana; angka 50% di materi adalah panduan, bukan aturan universal.",
+      "detail": "Mulai dari model detail untuk jarak dekat, lalu pertahankan siluet utama pada versi jauh. Sekitar 50% adalah patokan dalam soal. Target sebenarnya bergantung ukuran di layar dan perangkat."
     },
     {
       "id": "class-q25",
@@ -89,7 +91,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Modifier yang belum di-Apply menyimpan parameter agar perubahan masih dapat diedit. Ini memudahkan revisi."
+      "explanation": "Modifier yang belum di-Apply menyimpan parameter agar perubahan masih dapat diedit. Ini memudahkan revisi.",
+      "detail": "Modifier tetap bisa diatur ulang selama belum di-Apply. Misalnya, ubah sumbu Mirror atau level Subdivision sesudah melihat hasilnya. Apply memasukkan perubahan ke mesh."
     },
     {
       "id": "class-q26",
@@ -119,7 +122,8 @@
       "answer": [
         "D"
       ],
-      "explanation": "OBJ biasanya digunakan untuk mesh statis sederhana. FBX lebih umum saat rig atau animasi juga perlu dipindahkan."
+      "explanation": "OBJ biasanya digunakan untuk mesh statis sederhana. FBX lebih umum saat rig atau animasi juga perlu dipindahkan.",
+      "detail": "OBJ cocok untuk geometri statis, termasuk UV dan normal. Untuk tulang atau animation clip, gunakan format yang mendukungnya, seperti FBX atau glTF jika didukung engine."
     },
     {
       "id": "class-q31",
@@ -149,7 +153,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Lebih banyak geometri menambah kerja GPU dan pemakaian memori. Dampaknya dapat berupa frame time lebih tinggi dan FPS turun."
+      "explanation": "Lebih banyak geometri menambah kerja GPU dan pemakaian memori. Dampaknya dapat berupa frame time lebih tinggi dan FPS turun.",
+      "detail": "Banyak triangle menambah beban geometri, terutama jika objek yang sama muncul berkali-kali. Profiling di engine membantu membedakan beban mesh dari texture, shader, dan faktor lain."
     },
     {
       "id": "class-q34",
@@ -179,7 +184,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Modular modeling membangun environment dari bagian yang dapat dipakai ulang, misalnya dinding, lantai, jendela, atau pipa."
+      "explanation": "Modular modeling membangun environment dari bagian yang dapat dipakai ulang, misalnya dinding, lantai, jendela, atau pipa.",
+      "detail": "Dengan modul dinding, sudut, dan jendela yang ukurannya konsisten, tim dapat merakit beberapa ruangan tanpa memodelkan ulang setiap bagian. Samakan grid dan titik sambungan agar tidak timbul celah."
     },
     {
       "id": "class-q41",
@@ -209,7 +215,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Normal map menyimpan arah permukaan untuk memberi ilusi detail shading pada mesh low-poly, tanpa menambah polygon."
+      "explanation": "Normal map menyimpan arah permukaan untuk memberi ilusi detail shading pada mesh low-poly, tanpa menambah polygon.",
+      "detail": "Bake normal map menyalin variasi arah permukaan dari high-poly ke tekstur low-poly. Goresan dangkal bisa tetap terlihat saat lampu bergerak, tetapi normal map tidak menyalin kontur high-poly."
     },
     {
       "id": "class-q46",
@@ -239,7 +246,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Budget ditetapkan sesuai kategori aset dan platform. Performa akhirnya perlu diuji di engine/perangkat target."
+      "explanation": "Budget ditetapkan sesuai kategori aset dan platform. Performa akhirnya perlu diuji di engine/perangkat target.",
+      "detail": "Karakter utama bisa mendapat budget lebih besar daripada prop kecil. Jumlah objek yang terlihat bersamaan dan pengukuran frame time di perangkat target menentukan apakah budget itu realistis."
     },
     {
       "id": "class-q47",
@@ -269,7 +277,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Setelah low-poly memiliki UV, detail high-poly dapat diproyeksikan dan disimpan sebagai normal map/AO."
+      "explanation": "Setelah low-poly memiliki UV, detail high-poly dapat diproyeksikan dan disimpan sebagai normal map/AO.",
+      "detail": "UV low-poly menjadi alamat piksel tempat hasil bake disimpan. Normal map menyimpan arah permukaan dan AO menyimpan perkiraan occlusion lokal. Periksa hasil pada aset tanpa high-poly sebelum ekspor."
     },
     {
       "id": "class-q49",
@@ -299,7 +308,8 @@
       "answer": [
         "C"
       ],
-      "explanation": "Materi menyebut Blender memakai Z-up dan banyak engine memakai Y-up. Atur sumbu Forward/Up ketika ekspor/impor."
+      "explanation": "Materi menyebut Blender memakai Z-up dan banyak engine memakai Y-up. Atur sumbu Forward/Up ketika ekspor/impor.",
+      "detail": "Blender memakai Z-up dan banyak engine memakai Y-up, tetapi konvensi engine berbeda-beda. Cocokkan Forward/Up dan uji ekspor dengan aset yang punya arah depan yang jelas."
     },
     {
       "id": "class-q50",
@@ -329,7 +339,8 @@
       "answer": [
         "C"
       ],
-      "explanation": "Atlas dan trim sheet memungkinkan banyak permukaan memakai satu texture/material, sehingga draw call dapat dikurangi."
+      "explanation": "Atlas dan trim sheet memungkinkan banyak permukaan memakai satu texture/material, sehingga draw call dapat dikurangi.",
+      "detail": "Texture atlas mengemas beberapa gambar ke satu tekstur. Trim sheet menyediakan strip detail yang bisa dipakai berulang, misalnya lis. Kedua cara membantu berbagi material, yang dapat memungkinkan batching."
     },
     {
       "id": "class-q58",
@@ -359,13 +370,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Animator Controller/state machine mengatur perpindahan clip berdasarkan kondisi atau parameter seperti kecepatan dan input pemain."
+      "explanation": "Animator Controller/state machine mengatur perpindahan clip berdasarkan kondisi atau parameter seperti kecepatan dan input pemain.",
+      "detail": "Clip idle, walk, dan run adalah isi animasinya. State machine memilih clip dan mengatur transisi berdasarkan kondisi seperti speed, termasuk waktu blending antarpose."
     },
     {
       "id": "practice-game-01",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 1,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Tim sudah menetapkan referensi dan batas polygon. Langkah modeling berikutnya adalah ...",
@@ -390,13 +402,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Blockout menguji ukuran dan siluet dasar dengan primitive sebelum detail dikerjakan."
+      "explanation": "Blockout menguji ukuran dan siluet dasar dengan primitive sebelum detail dikerjakan.",
+      "detail": "Dengan bentuk balok sederhana, tim bisa menguji ukuran pintu terhadap karakter dan jarak berjalan sebelum mengerjakan detail. Perubahan pada tahap ini biasanya lebih cepat."
     },
     {
       "id": "practice-game-02",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 2,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Pemain melihat pohon dari jauh. Versi LOD yang sesuai sebaiknya ...",
@@ -421,13 +434,14 @@
       "answer": [
         "B"
       ],
-      "explanation": "Objek jauh tampak lebih kecil di layar, sehingga versi mesh yang lebih sederhana biasanya cukup."
+      "explanation": "Objek jauh tampak lebih kecil di layar, sehingga versi mesh yang lebih sederhana biasanya cukup.",
+      "detail": "Ketika pohon hanya menempati sedikit piksel, cabang kecil bisa disederhanakan. Pertahankan massa tajuk agar perpindahan LOD tidak terlalu mencolok."
     },
     {
       "id": "practice-game-03",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 3,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Mengapa polygon budget untuk mobile dan PC dapat berbeda?",
@@ -452,13 +466,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Kemampuan GPU dan memori berbeda. Budget juga dipengaruhi jarak kamera dan banyaknya aset yang terlihat bersamaan."
+      "explanation": "Kemampuan GPU dan memori berbeda. Budget juga dipengaruhi jarak kamera dan banyaknya aset yang terlihat bersamaan.",
+      "detail": "Perangkat target dan jumlah objek yang tampak menentukan seberapa besar bagian frame time yang tersedia untuk geometri. Budget harus diperiksa pada scene yang mendekati game sebenarnya."
     },
     {
       "id": "practice-game-04",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 4,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Banyak objek memakai material dan texture yang sama. Teknik yang dapat menurunkan draw call adalah ...",
@@ -483,13 +498,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Atlas mengemas beberapa gambar ke satu texture sehingga lebih banyak bagian dapat berbagi material dan batch."
+      "explanation": "Atlas mengemas beberapa gambar ke satu texture sehingga lebih banyak bagian dapat berbagi material dan batch.",
+      "detail": "Beberapa bagian dapat mengambil tekstur dari area atlas berbeda sambil menggunakan satu material. Draw call turun bila engine bisa melakukan batching, yang juga bergantung pada konfigurasi render."
     },
     {
       "id": "practice-game-05",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 5,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Texture untuk aset game sebaiknya dikompresi karena ...",
@@ -514,13 +530,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Texture dapat memakan banyak memori. Kompresi dan resolusi yang tepat membantu memenuhi batas platform."
+      "explanation": "Texture dapat memakan banyak memori. Kompresi dan resolusi yang tepat membantu memenuhi batas platform.",
+      "detail": "Kompresi yang tepat membantu mengurangi biaya distribusi atau penggunaan memori GPU. Periksa artefak pada platform target, terutama pada normal map dan texture dengan alpha."
     },
     {
       "id": "practice-game-06",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 6,
       "type": "single",
       "difficulty": "medium",
       "prompt": "UV seam sebaiknya ditempatkan ...",
@@ -545,13 +562,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Seam membuka mesh menjadi bidang 2D. Menempatkannya di area tersembunyi membantu mengurangi bekas sambungan yang tampak."
+      "explanation": "Seam membuka mesh menjadi bidang 2D. Menempatkannya di area tersembunyi membantu mengurangi bekas sambungan yang tampak.",
+      "detail": "Pada karakter, belakang kepala sering lebih aman daripada tengah wajah. Pilih seam yang juga membuat UV mudah dibentangkan agar tekstur tidak terlalu melar."
     },
     {
       "id": "practice-game-07",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 7,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Apa tujuan bake normal dan AO dari high-poly ke low-poly?",
@@ -576,13 +594,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Bake memproyeksikan detail permukaan high-poly ke texture low-poly. Mesh akhir memakai lebih sedikit polygon."
+      "explanation": "Bake memproyeksikan detail permukaan high-poly ke texture low-poly. Mesh akhir memakai lebih sedikit polygon.",
+      "detail": "Normal map memberi detail shading dan AO menegaskan celah lokal. Periksa apakah garis sambungan UV menimbulkan artefak dan apakah bentuk utama masih terbaca pada geometri low-poly."
     },
     {
       "id": "practice-game-08",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 8,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Karakter dengan rig dan animasi akan diekspor ke engine umum. Format yang sering dipakai adalah ...",
@@ -607,13 +626,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "FBX umum digunakan untuk memindahkan mesh bersama rig dan animasi. Periksa pengaturan ekspor sesuai engine."
+      "explanation": "FBX umum digunakan untuk memindahkan mesh bersama rig dan animasi. Periksa pengaturan ekspor sesuai engine.",
+      "detail": "FBX dapat membawa skin weights, skeleton, dan clip. Uji animasi singkat sesudah impor untuk mengecek skala, rotasi, dan pose. OBJ lebih cocok untuk model statis."
     },
     {
       "id": "practice-game-09",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 9,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Aset tampak berputar 90° setelah diimpor. Hal pertama yang perlu diperiksa adalah ...",
@@ -638,13 +658,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Blender dan engine dapat memakai orientasi sumbu berbeda. Forward/Up axes dan transform perlu diselaraskan saat ekspor/impor."
+      "explanation": "Blender dan engine dapat memakai orientasi sumbu berbeda. Forward/Up axes dan transform perlu diselaraskan saat ekspor/impor.",
+      "detail": "Ekspor sebuah aset dengan penanda arah depan lalu cocokkan dengan konvensi engine. Periksa juga transform objek dan armature supaya rotasi tidak dikonversi dua kali."
     },
     {
       "id": "practice-game-10",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 10,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Mengapa face tersembunyi di dalam model kadang dihapus?",
@@ -669,13 +690,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Face yang tidak terlihat dari luar menghabiskan geometri tanpa menambah tampilan; penghapusan perlu tetap menjaga mesh valid."
+      "explanation": "Face yang tidak terlihat dari luar menghabiskan geometri tanpa menambah tampilan; penghapusan perlu tetap menjaga mesh valid.",
+      "detail": "Face di antara dua bagian yang tertutup permanen bisa dibuang jika tidak dibutuhkan untuk bayangan, collision, atau potongan yang dapat terbuka saat dimainkan."
     },
     {
       "id": "practice-game-11",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 11,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Game harus menampilkan banyak frame setiap detik. Ini berarti aset perlu ...",
@@ -700,13 +722,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Real-time rendering memiliki anggaran waktu per frame. Aset berat dapat menghambat FPS."
+      "explanation": "Real-time rendering memiliki anggaran waktu per frame. Aset berat dapat menghambat FPS.",
+      "detail": "Pada 60 FPS, satu frame perlu selesai sekitar 16,7 ms. Beban geometri, shader, dan pekerjaan CPU berbagi waktu ini, jadi nilai aset di scene nyata."
     },
     {
       "id": "practice-game-12",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 12,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Dalam PBR, map yang biasanya menyimpan informasi kekasaran permukaan adalah ...",
@@ -731,13 +754,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Roughness map mengatur seberapa tajam atau menyebar pantulan permukaan."
+      "explanation": "Roughness map mengatur seberapa tajam atau menyebar pantulan permukaan.",
+      "detail": "Pada beberapa material, roughness disimpan sebagai saluran gambar gabungan. Pastikan engine membaca saluran itu sebagai roughness. Smoothness memakai arah nilai yang terbalik."
     },
     {
       "id": "practice-game-13",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 13,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Karakter ingin menggerakkan tangan dengan memutar bahu lalu siku satu per satu. Ini contoh ...",
@@ -762,13 +786,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Forward Kinematics menggerakkan rantai dari parent ke child, misalnya bahu lalu siku."
+      "explanation": "Forward Kinematics menggerakkan rantai dari parent ke child, misalnya bahu lalu siku.",
+      "detail": "Pada FK, rotasi bahu menggerakkan siku dan tangan. Pada IK, tangan diberi target posisi dan solver menghitung sudut yang diperlukan pada bahu serta siku."
     },
     {
       "id": "practice-game-14",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 14,
       "type": "single",
       "difficulty": "medium",
       "prompt": "State machine memilih animasi lari saat parameter speed melewati nilai tertentu. Komponen yang mengatur transisi ini adalah ...",
@@ -793,13 +818,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "State machine berpindah antar-animasi berdasarkan parameter/kondisi seperti speed atau input."
+      "explanation": "State machine berpindah antar-animasi berdasarkan parameter/kondisi seperti speed atau input.",
+      "detail": "Buat kondisi transisi seperti speed melewati ambang tertentu dan atur blending agar perubahan pose terasa halus. Clip lari sendiri tidak memilih kapan ia diputar."
     },
     {
       "id": "practice-game-15",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 15,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Untuk membandingkan apakah optimasi benar-benar meningkatkan performa, ukur ...",
@@ -824,13 +850,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Metrik ini menggambarkan biaya rendering dan memori. Perbandingan dilakukan pada kondisi uji yang sama."
+      "explanation": "Metrik ini menggambarkan biaya rendering dan memori. Perbandingan dilakukan pada kondisi uji yang sama.",
+      "detail": "Bandingkan scene yang sama pada perangkat yang sama. Jika triangle berkurang tetapi frame time tidak membaik, periksa draw call atau shader untuk menemukan beban utama."
     },
     {
       "id": "practice-game-16",
       "module": "game",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 16,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Saat membuat aset untuk VR, keputusan yang paling penting adalah ...",
@@ -855,7 +882,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "VR memerlukan respons real-time yang stabil. Detail perlu dipilih sesuai jarak pandang dan perangkat tujuan."
+      "explanation": "VR memerlukan respons real-time yang stabil. Detail perlu dipilih sesuai jarak pandang dan perangkat tujuan.",
+      "detail": "Pengguna VR mengandalkan pembaruan visual yang cepat saat kepala bergerak. LOD dan pencahayaan yang efisien membantu menjaga frame time stabil pada headset target."
     }
   ]
 }

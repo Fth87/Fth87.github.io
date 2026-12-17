@@ -29,7 +29,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Concept development menetapkan batas dan arah proyek, seperti durasi, gaya, audiens, karakter, dan kebutuhan output."
+      "explanation": "Concept development menetapkan batas dan arah proyek, seperti durasi, gaya, audiens, karakter, dan kebutuhan output.",
+      "detail": "Sebelum membuat aset, tim menentukan untuk siapa animasi dibuat, seperti apa gayanya, dan berapa durasinya. Keputusan ini membatasi pekerjaan modeling, texturing, dan editing berikutnya."
     },
     {
       "id": "class-q17",
@@ -59,7 +60,8 @@
       "answer": [
         "D"
       ],
-      "explanation": "Compositing menggabungkan beberapa layer gambar, footage live-action, CG, dan efek agar menjadi satu shot."
+      "explanation": "Compositing menggabungkan beberapa layer gambar, footage live-action, CG, dan efek agar menjadi satu shot.",
+      "detail": "Green screen dipisahkan dengan chroma key. Compositing menyatukan hasil key, karakter CG, dan layer efek, lalu menyesuaikan warna atau cahaya supaya terlihat satu adegan."
     },
     {
       "id": "class-q32",
@@ -89,7 +91,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Box modeling adalah teknik membuat model dari bentuk dasar. Spline, keyframe, dan motion capture adalah cara menghasilkan gerakan."
+      "explanation": "Box modeling adalah teknik membuat model dari bentuk dasar. Spline, keyframe, dan motion capture adalah cara menghasilkan gerakan.",
+      "detail": "Box modeling membentuk mesh dari primitive seperti kubus. Animasi seperti keyframe atau path mengatur perubahan properti terhadap waktu. Model hasil box modeling tetap bisa dianimasikan setelahnya."
     },
     {
       "id": "class-q44",
@@ -119,7 +122,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Rigging menyiapkan armature, bone, kontrol, dan hubungan yang memungkinkan karakter digerakkan. Mesh kemudian dihubungkan lewat skinning/weights."
+      "explanation": "Rigging menyiapkan armature, bone, kontrol, dan hubungan yang memungkinkan karakter digerakkan. Mesh kemudian dihubungkan lewat skinning/weights.",
+      "detail": "Buat armature, pasangkan mesh, lalu uji pose. Rigging menyiapkan alat untuk menggerakkan karakter. Keyframe menentukan kapan pose itu muncul saat animasi diputar."
     },
     {
       "id": "class-q45",
@@ -149,7 +153,8 @@
       "answer": [
         "B"
       ],
-      "explanation": "Materi menyatakan CGI dan animasi 3D memakai teknik/metode yang sama; istilahnya menggambarkan konteks penggunaan imagery yang dihasilkan komputer."
+      "explanation": "Materi menyatakan CGI dan animasi 3D memakai teknik/metode yang sama; istilahnya menggambarkan konteks penggunaan imagery yang dihasilkan komputer.",
+      "detail": "CGI mencakup citra hasil komputer, termasuk gambar diam dan efek untuk film. 3D animation menggunakan teknik CGI seperti modeling, lighting, dan rendering pada rangkaian frame dengan gerak."
     },
     {
       "id": "class-q55",
@@ -179,7 +184,8 @@
       "answer": [
         "A"
       ],
-      "explanation": "Pipeline menyelaraskan orang, perangkat, dan urutan kerja agar aset animasi selesai sesuai waktu produksi."
+      "explanation": "Pipeline menyelaraskan orang, perangkat, dan urutan kerja agar aset animasi selesai sesuai waktu produksi.",
+      "detail": "Pipeline menjelaskan urutan dan serah terima pekerjaan. Contohnya, model dan rig harus siap sebelum animator membuat pose, lalu tim lighting dan compositing menyiapkan tampilan akhir."
     },
     {
       "id": "class-q61",
@@ -209,13 +215,14 @@
       "answer": [
         "B"
       ],
-      "explanation": "Bake menyimpan hasil hitungan simulasi atau animasi ke cache agar playback/render dapat memakai hasil yang sudah dihitung."
+      "explanation": "Bake menyimpan hasil hitungan simulasi atau animasi ke cache agar playback/render dapat memakai hasil yang sudah dihitung.",
+      "detail": "Setelah simulasi di-bake, timeline dapat memakai hasil yang sudah disimpan per frame. Jika gaya angin atau collision berubah, bebaskan cache lama dan bake ulang agar perubahan terlihat."
     },
     {
       "id": "practice-animation-01",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 1,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Urutan pipeline animasi yang benar adalah ...",
@@ -240,13 +247,14 @@
       "answer": [
         "B"
       ],
-      "explanation": "Proyek direncanakan dulu, aset dan animasi diproduksi, lalu hasilnya dipoles dan disunting di post-production."
+      "explanation": "Proyek direncanakan dulu, aset dan animasi diproduksi, lalu hasilnya dipoles dan disunting di post-production.",
+      "detail": "Pre-production menetapkan rencana seperti konsep dan storyboard. Production membuat aset dan gerak. Post-production menyatukan hasil dengan editing, compositing, dan penyesuaian akhir."
     },
     {
       "id": "practice-animation-02",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 2,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Storyboard membantu tim merencanakan ...",
@@ -271,13 +279,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Storyboard memperlihatkan apa yang terjadi lebih dulu dan berikutnya, serta bagaimana visual berinteraksi dengan narasi atau suara."
+      "explanation": "Storyboard memperlihatkan apa yang terjadi lebih dulu dan berikutnya, serta bagaimana visual berinteraksi dengan narasi atau suara.",
+      "detail": "Sketsa yang diberi urutan memungkinkan tim mengecek kapan kamera berpindah dan kapan narasi atau dialog harus terdengar. Jika durasi shot perlu diuji, storyboard bisa dijadikan animatic."
     },
     {
       "id": "practice-animation-03",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 3,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Seorang animator ingin karakter dapat menekuk siku. Persiapan tulang dan kontrol termasuk ...",
@@ -302,13 +311,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Rigging membuat skeleton dan kontrol yang dipakai animator untuk menggerakkan karakter."
+      "explanation": "Rigging membuat skeleton dan kontrol yang dipakai animator untuk menggerakkan karakter.",
+      "detail": "Bone dan kontrol memberi animator cara menekuk siku. Mesh harus mengikuti rig dengan weight yang tepat agar perubahan pose menghasilkan deformasi yang masuk akal."
     },
     {
       "id": "practice-animation-04",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 4,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Weight painting digunakan untuk ...",
@@ -333,13 +343,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Weights menentukan vertex mana yang mengikuti bone dan seberapa kuat pengaruhnya."
+      "explanation": "Weights menentukan vertex mana yang mengikuti bone dan seberapa kuat pengaruhnya.",
+      "detail": "Vertex di lengan atas umumnya lebih dipengaruhi bone bahu. Di sekitar siku, pengaruh dua bone dapat dibaurkan supaya lipatan tidak patah tajam."
     },
     {
       "id": "practice-animation-05",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 5,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Animator menyimpan posisi objek pada frame 1 dan frame 30, lalu Blender membuat perpindahan di antaranya. Ini adalah ...",
@@ -364,13 +375,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Keyframe menyimpan nilai pada waktu tertentu; interpolasi membentuk perubahan di antara keyframe."
+      "explanation": "Keyframe menyimpan nilai pada waktu tertentu; interpolasi membentuk perubahan di antara keyframe.",
+      "detail": "Keyframe menyimpan nilai properti pada waktu tertentu. Interpolation mengisi nilai di antaranya. Kurva linear memberi kecepatan tetap, sedangkan easing dapat memperlambat gerak dekat titik awal dan akhir."
     },
     {
       "id": "practice-animation-06",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 6,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Data motion capture biasanya digunakan dengan cara ...",
@@ -395,13 +407,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Motion capture merekam gerak, lalu data dapat dipetakan ke skeleton/rig karakter."
+      "explanation": "Motion capture merekam gerak, lalu data dapat dipetakan ke skeleton/rig karakter.",
+      "detail": "Cocokkan gerak performer ke rig dengan retargeting. Perbedaan panjang kaki bisa membuat telapak bergeser, sehingga kontak kaki perlu diperiksa dan diperbaiki setelah transfer."
     },
     {
       "id": "practice-animation-07",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 7,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Objek yang harus bergerak mengikuti jalur kurva paling tepat dianimasikan dengan ...",
@@ -426,13 +439,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Spline menyediakan lintasan; objek dapat mengikuti perubahan posisi dan arah sepanjang kurva."
+      "explanation": "Spline menyediakan lintasan; objek dapat mengikuti perubahan posisi dan arah sepanjang kurva.",
+      "detail": "Sebuah curve menentukan lintasan kamera. Pengaturan progres menentukan kapan kamera sampai di tikungan, sedangkan orientasi bisa diatur agar kamera menghadap arah gerak."
     },
     {
       "id": "practice-animation-08",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 8,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Footage green screen digabung dengan karakter CG pada tahap ...",
@@ -457,13 +471,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Compositing menyatukan footage dan elemen CG, termasuk keying green screen."
+      "explanation": "Compositing menyatukan footage dan elemen CG, termasuk keying green screen.",
+      "detail": "Setelah green screen dipisahkan, layer karakter CG digabung dengan footage. Ukuran, warna, dan bayangan perlu konsisten agar karakter terasa berada di lokasi yang sama."
     },
     {
       "id": "practice-animation-09",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 9,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Apa perbedaan render still dan render animation?",
@@ -488,13 +503,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Animasi tersusun dari frame-frame yang diputar berurutan. Satu still hanya memiliki satu frame gambar."
+      "explanation": "Animasi tersusun dari frame-frame yang diputar berurutan. Satu still hanya memiliki satu frame gambar.",
+      "detail": "Satu render still hanya mengambil satu frame. Render animation menghitung rentang frame, lalu menyimpannya sebagai urutan gambar atau video agar gerak dapat diputar."
     },
     {
       "id": "practice-animation-10",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 10,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Menentukan target audiens dan gaya visual sebelum modeling paling tepat dilakukan di ...",
@@ -519,13 +535,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Keputusan proyek seperti audiens, gaya, durasi dan kebutuhan karakter menjadi fondasi sebelum produksi."
+      "explanation": "Keputusan proyek seperti audiens, gaya, durasi dan kebutuhan karakter menjadi fondasi sebelum produksi.",
+      "detail": "Gaya kartun untuk anak dan gaya realistis untuk dokumenter membutuhkan desain aset dan teknik animasi yang berbeda. Tetapkan kebutuhan ini sebelum model final mulai dibuat."
     },
     {
       "id": "practice-animation-11",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 11,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Animasi berdurasi 4 detik dibuat pada 24 fps. Berapa frame yang perlu dirender?",
@@ -550,13 +567,14 @@
       "answer": [
         "C"
       ],
-      "explanation": "Jumlah frame = durasi × frame rate = 4 × 24 = 96 frame."
+      "explanation": "Jumlah frame = durasi × frame rate = 4 × 24 = 96 frame.",
+      "detail": "Kalikan 4 detik dengan 24 frame per detik untuk memperoleh 96 frame. Dalam rentang inklusif dari frame 1 sampai 96, jumlah gambarnya 96."
     },
     {
       "id": "practice-animation-12",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 12,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Film dibuat dengan memotret objek nyata sedikit demi sedikit lalu menggabungkan fotonya. Teknik ini disebut ...",
@@ -581,13 +599,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Stop motion merekam objek fisik dalam pose kecil yang berubah di setiap foto."
+      "explanation": "Stop motion merekam objek fisik dalam pose kecil yang berubah di setiap foto.",
+      "detail": "Misalnya, boneka difoto, lengannya digeser sedikit, lalu foto berikutnya diambil. Saat diputar berurutan, kumpulan perubahan posisi kecil terlihat sebagai gerakan."
     },
     {
       "id": "practice-animation-13",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 13,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Teknik menggambar gerak dengan mengikuti footage live-action sebagai acuan disebut ...",
@@ -612,13 +631,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Rotoscoping menggunakan footage sebagai referensi untuk menggambar atau menganimasikan gerak."
+      "explanation": "Rotoscoping menggunakan footage sebagai referensi untuk menggambar atau menganimasikan gerak.",
+      "detail": "Animator memakai pose dan timing dari footage, lalu menjiplak atau menyesuaikannya frame demi frame. Motion capture mengambil data pergerakan untuk diterapkan ke rig."
     },
     {
       "id": "practice-animation-14",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 14,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Pilih simulasi yang tepat untuk kain bendera yang tertiup angin.",
@@ -643,13 +663,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Cloth simulation menghitung gerak kain berdasarkan sifat fisik dan gaya seperti angin."
+      "explanation": "Cloth simulation menghitung gerak kain berdasarkan sifat fisik dan gaya seperti angin.",
+      "detail": "Cloth membuat kain dapat melipat dan merespons gaya. Pin titik di dekat tiang supaya bagian ujungnya tetap menempel, dan tambahkan gaya angin untuk menggerakkan bagian bebas."
     },
     {
       "id": "practice-animation-15",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 15,
       "type": "single",
       "difficulty": "medium",
       "prompt": "Setelah mengubah pengaturan simulasi, hasil cache lama masih tampak. Langkah yang masuk akal adalah ...",
@@ -674,13 +695,14 @@
       "answer": [
         "A"
       ],
-      "explanation": "Cache lama menyimpan hasil hitungan sebelumnya. Perubahan parameter biasanya memerlukan cache yang diperbarui."
+      "explanation": "Cache lama menyimpan hasil hitungan sebelumnya. Perubahan parameter biasanya memerlukan cache yang diperbarui.",
+      "detail": "Cache berisi hasil dari pengaturan lama. Hapus atau bebaskan cache lebih dulu, lalu hitung kembali supaya perubahan massa, gaya, atau collision benar-benar memengaruhi timeline."
     },
     {
       "id": "practice-animation-16",
       "module": "animation",
       "source": "practice",
-      "sourceNumber": null,
+      "sourceNumber": 16,
       "type": "multiple",
       "difficulty": "medium",
       "prompt": "Pilih semua arti kata bake yang benar.",
@@ -707,7 +729,8 @@
         "B",
         "D"
       ],
-      "explanation": "Bake adalah istilah umum untuk menyimpan hasil perhitungan. Simulasi/cache dan normal-map baking memiliki data serta tujuan yang berbeda."
+      "explanation": "Bake adalah istilah umum untuk menyimpan hasil perhitungan. Simulasi/cache dan normal-map baking memiliki data serta tujuan yang berbeda.",
+      "detail": "Simulasi menyimpan posisi atau kondisi per frame ke cache. Texture baking menyimpan hasil proyeksi ke piksel UV. Istilah bake sama, tetapi data hasilnya berbeda."
     }
   ]
 }
